@@ -16,7 +16,7 @@ Using harvesting CSW records to a local folder as an example for a quick start g
   * Select a broker type (e.g. Folder)
   * Enter necessary information, e.g.
     * Title: myoutputfolder
-    * Root folder: \\\uncserver\myoutputfolder (make sure the folder has written permission)
+    * Root folder: \\\uncserver\myoutputfolder (make sure the folder has write permission)
   * Submit
 
 **3. Create harvest task**
