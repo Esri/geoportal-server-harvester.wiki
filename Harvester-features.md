@@ -1,4 +1,4 @@
-##Geoportal Server Harvester features
+##Harvester features
 
 Following is a list of features for the Geoportal Server harvester:
 
