@@ -1,4 +1,7 @@
-## Geoportal Server harvester features
+##Geoportal Server Harvester features
+
+Following is a list of features for the Geoportal Server harvester:
+
 **1. Support harvesting from a variety of source types:**
   * ArcGIS Server services
   * Portal for ArcGIS/ArcGIS Online
