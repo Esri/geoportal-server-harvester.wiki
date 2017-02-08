@@ -1,5 +1,5 @@
 ## Geoportal Server harvester features
-1. Support harvesting from a variety of source types:
+**1. Support harvesting from a variety of source types:**
   * ArcGIS Server services
   * Portal for ArcGIS/ArcGIS Online
   * Geoportal Server 2.0
@@ -8,16 +8,16 @@
   * WAF (Web Accessible Folder)
   * Files Stored on a local folder
                 
-2. Support harvesting to multiple destination repository types:
+**2. Support harvesting to multiple destination repository types:**
   * Geoportal Server 2.0
   * Local folder
   * Portal for ArcGIS/ArcGIS Online
 
-3. Extensibility:
+**3. Extensibility:**
   * API for creating custom protocol adaptors for both data source and destinations
   * API for creating custom filters, processors, metadata analyzers or other elements of the workflow
 
-4. Multiple deployment options:
+**4. Multiple deployment options:**
   * Deploy and run as a web application inside Java web server like Apache Tomcat, Oracle Glassfish, etc.
   * Deploy and run as a web application as part of geoportal server 2.x to leverage geoportal server authentication capabilities
   * Run as standalone, command line Java application
