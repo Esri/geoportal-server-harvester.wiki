@@ -8,13 +8,13 @@ java -jar harvest.jar [options] [-file <file>] | [-task <task definition>]
 ```
 where:  
 
-options are:  
+  * options are:  
 ```
    -h,--help: to display help  for the harvest command   
    -v,--version: to display harvester version number  
    -V,--verbose: to receive more detailed information during harvesting  
 ```	
-commands are:	
+  * commands are:	
 ```
    -f,--file <arg>: to perform harvesting by the task defined in a file, you can either use a file exported from the harvester application or create the file manually.  
    -t,--task <task definition>:  to perform harvesting by the task defined at the command line, this will be involve entering all parameters of the task.   
@@ -77,18 +77,22 @@ commands are:
 ####Note: 
   * With the -t option,  user should supply command line with the task definition rather than path to that task definition file, so:
 
-```java –jar harvest.jar –t “<task definition>”```
+   ```
+   java –jar harvest.jar –t “<task definition>”
+   ```
 
-  * Please note that there is a double quote with the actual task definition in it. Let’s say for simplicity, the task looks like this (JSON)
+  * Please note that there is a double quote with the actual task definition in it, there will be a difference between LINUX and Windows on how the command will look like, let’s say for simplicity, the task looks like this (JSON)
 
-```{“source”: {}, “destinations”: []}```
+   ```
+   {“source”: {}, “destinations”: []}
+   ```
 
     On Linux (Unix) platform the content of the task can be provided in a single quote, the command will be look like:
-```
-java –jar harvest.jar –t ‘{“source”: {}, “destinations”: []}’
-```
+   ```
+   java –jar harvest.jar –t ‘{“source”: {}, “destinations”: []}’
+   ```
     On Windows platform, the double quotes will have to be escaped, the command will be look like:
-``` 
-java –jar harvest.jar –t “{““source””: {}, ““destinations””: []}”
-```
+   ``` 
+   java –jar harvest.jar –t “{““source””: {}, ““destinations””: []}”
+   ```
 		
