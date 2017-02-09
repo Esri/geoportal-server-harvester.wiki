@@ -45,6 +45,35 @@ commands are:
 }
 ```
 
+####Following is a task definition example: 
+ 
+```
+{
+	"source" : {
+		"type" : "CSW",
+		"label" : "GEOSUR",
+		"properties" : {
+			"csw-host-url" : "http://www.geosur.info/geoportal/csw",
+			"csw-profile-id" : "urn:ogc:CSW:2.0.2:HTTP:OGCCORE:ESRI:GPT"
+		}
+	},
+	"destinations" : [{
+			"action" : {
+				"type" : "GPT",
+				"label" : "GPT",
+				"properties" : {
+					"gpt-host-url" : "http://localhost:8080/geoportal",
+					"cred-username" : "user name",
+					"cred-password" : "user password",
+					"gpt-cleanup" : "true"
+				}
+			}
+		}
+	],
+	"incremental" : false,
+	"ignoreReobots" : true
+}
+```
 
 
 		
