@@ -81,7 +81,7 @@ where:
    java –jar harvest.jar –t “<task definition>”
    ```
 
-  * Please note that there is a double quote with the actual task definition in it, there will be a difference between LINUX and Windows on how the command will look like, let’s say for simplicity, the task looks like this (JSON)
+  * Please note that there is a double quote with the actual task definition in it, there will be a difference between Linux/Unix and Windows on how the command will look like, let’s say for simplicity, the task looks like this (JSON)
 
    ```
    {“source”: {}, “destinations”: []}
