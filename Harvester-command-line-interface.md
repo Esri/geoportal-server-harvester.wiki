@@ -74,6 +74,21 @@ commands are:
 	"ignoreReobots" : true
 }
 ```
+####Note: 
+  * With the -t option,  user should supply command line with the task definition rather than path to that task definition file, so:
 
+```java –jar harvest.jar –t “<task definition>”```
 
+  * Please note that there is a double quote with the actual task definition in it. Let’s say for simplicity, the task looks like this (JSON)
+
+```{“source”: {}, “destinations”: []}```
+
+    On Linux (Unix) platform the content of the task can be provided in a single quote, the command will be look like:
+```
+java –jar harvest.jar –t ‘{“source”: {}, “destinations”: []}’
+```
+    On Windows platform, the double quotes will have to be escaped, the command will be look like:
+``` 
+java –jar harvest.jar –t “{““source””: {}, ““destinations””: []}”
+```
 		
