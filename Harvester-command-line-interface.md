@@ -10,17 +10,40 @@ where:
 
 options are:  
 ```
-   -h,--help : to display help  for the harvest command   
-   -v,--version : to display harvester version number  
-   -V,--verbose : to receive more detailed information during harvesting  
+   -h,--help: to display help  for the harvest command   
+   -v,--version: to display harvester version number  
+   -V,--verbose: to receive more detailed information during harvesting  
 ```	
 commands are:	
 ```
-   -f,--file <arg>  : to perform harvesting by the task defined in a file, you can either use a file can exported from the harvester application () or create the file manually.  
-   -t,--task <task definition> : to perform harvesting by the task defined at the command line, this will be involve entering all the   
+   -f,--file <arg>: to perform harvesting by the task defined in a file, you can either use a file exported from the harvester application or create the file manually.  
+   -t,--task <task definition>:  to perform harvesting by the task defined at the command line, this will be involve entering all parameters of the task.   
 ```	
 ###Task definition syntax:   
-
+####The task definition is a JSON syntax with as follows:   
+```
+{
+	"source" : {
+		"type" : <Type of the adaptor: WAF | CSW | UNC | GPTSRC | AGS | AGP-IN | CKAN>,
+		"label" : <Short name of the source>,
+		"properties" : {
+			<properties custom for each adaptor type>
+		}
+	},
+	"destinations" : [{
+			"action" : {
+				"type" : <Type of the adaptor : FOLDER | GPT | AGP-OUT>,
+				"label" : <Short name of the destination>,
+				"properties" : {
+					<properties custom for each adaptor type>
+				}
+			}
+		}
+	]
+	"incremental" : <Perform incremental harvesting if possible: true|false; default is false>,
+	"ignoreRobots" : <Ignore directived from robots.txt if present>
+}
+```
 
 
 
