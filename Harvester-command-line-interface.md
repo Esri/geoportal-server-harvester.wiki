@@ -9,14 +9,16 @@ java -jar harvest.jar [options] [-file <file>] | [-task <task definition>]
 where:  
 
 options are:  
+```
    -h,--help : to display help  for the harvest command   
    -v,--version : to display harvester version number  
    -V,--verbose : to receive more detailed information during harvesting  
-	
+```	
 commands are:	
+```
    -f,--file <arg>  : to perform harvesting by the task defined in a file, you can either use a file can exported from the harvester application () or create the file manually.  
    -t,--task <task definition> : to perform harvesting by the task defined at the command line, this will be involve entering all the   
-	
+```	
 ###Task definition syntax:   
 
 
