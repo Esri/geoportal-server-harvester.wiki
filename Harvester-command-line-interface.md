@@ -20,7 +20,7 @@ commands are:
    -t,--task <task definition>:  to perform harvesting by the task defined at the command line, this will be involve entering all parameters of the task.   
 ```	
 ###Task definition syntax:   
-####The task definition is a JSON syntax with as follows:   
+####The task definition is a JSON syntax like the following:   
 ```
 {
 	"source" : {
@@ -41,7 +41,7 @@ commands are:
 		}
 	]
 	"incremental" : <Perform incremental harvesting if possible: true|false; default is false>,
-	"ignoreRobots" : <Ignore directived from robots.txt if present>
+	"ignoreRobots" : <Ignore directived from robots.txt if present: true|false; default is false>
 }
 ```
 
