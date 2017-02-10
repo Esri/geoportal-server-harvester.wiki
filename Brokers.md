@@ -2,7 +2,7 @@ This page contain description for input brokers and output brokers.
 
 ##Input brokers
 
-###ArcGIS Portal
+###Portal for ArcGIS
   * _**Title:**_ 
   * _**URL:**_ Example: http://www.arcgis.com, https://gpt1.esri.com/arcgis
   * _**Folder:**_ Name or id of a folder in Portal for ArcGIS/ArcGIS Online
@@ -49,14 +49,15 @@ This page contain description for input brokers and output brokers.
 
 ##Output brokers
 
-###ArcGIS Portal
+###Portal for ArcGIS
   * _**Title:**_
   * _**URL:**_ Example: http://www.arcgis.com, https://gpt1.esri.com/arcgis
   * _**Folder:**_  Name or id of a folder in ArcGIS Portal/ArcGIS Online
   * _**User name:**_
   * _**User password:**_
   * _**Perform cleanup:**_
-  * **Note: ** 
+  
+  * **Note:** 
     * The Portal for ArcGIS site need to be registered with the Java keystore on the harvester server.
     * Only those metadata with valid url(s) inside will be harvested to Portal for ArcGIS.
   
@@ -72,5 +73,6 @@ This page contain description for input brokers and output brokers.
   * _**Title:**_
   * _**Root folder:**_ Example: \\servername\outputfolder
   * _**Perform cleanup:**_
+  
   * **Note:**
      * The folder need to have write permission for Tomcat.
