@@ -8,9 +8,12 @@
   * Restart Tomcat if necessary
   * Open Harvester application (e.g. http://localhost:8080/harvester)
   * Run quick smoke test by following steps in [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
-  
-  
-###Additional configurations
 
 
 ##Option 2 - As stand alone application
+###Prerequisites
+  * JRE or JDK 8.x
+  
+###Installation steps
+  * Copy harvester.war to a destination folder
+  * Follow instructions in [Command line interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface) to run the tool.
