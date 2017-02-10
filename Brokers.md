@@ -1,4 +1,4 @@
-This page contain description for input brokers and output brokers.
+This page contains description for input brokers and output brokers.
 
 ##Input brokers
 
@@ -23,7 +23,7 @@ This page contain description for input brokers and output brokers.
   
 ###UNC Path
   * _Title:_
-  * _Root Folder:_ Example: \\servername\metadatat\iso19115
+  * _Root Folder:_ Example: \\\servername\metadatat\iso19115
   * _Pattern:_
   
 ###ArcGIS Server Services
@@ -70,7 +70,7 @@ This page contain description for input brokers and output brokers.
         
 ###Folder
   * _Title:_
-  * _Root folder:_ Example: \\servername\outputfolder
+  * _Root folder:_ Example: \\\servername\outputfolder
   * _Perform cleanup:_
   * **Note:**
      * The folder need to have write permission for Tomcat.
