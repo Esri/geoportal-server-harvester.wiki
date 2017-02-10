@@ -16,7 +16,7 @@ Using harvesting CSW records to a local folder as an example for a quick start g
   * Select a broker type (e.g. Folder)
   * Enter necessary information, e.g.
     * Title: myoutputfolder
-    * Root folder: \\\uncserver\myoutputfolder (make sure the folder has write permission)
+    * Root folder: \\\servername\myoutputfolder (make sure the folder has write permission)
   * Submit
 
 **3. Create harvest task**
@@ -34,5 +34,6 @@ Using harvesting CSW records to a local folder as an example for a quick start g
 **5. Check results**
   * Click "Home" on the left
   * Check the status of current running tasks in the "Processes" section
-  * When the status shown as "completed", Click "Tasks" on the left  
-  * Click "history" link for task to show the harvest result 
+  * When the status shown as "completed", click "Tasks" on the left  
+  * Click "history" link for the task to show the harvest result 
+  * Open the output folder (e.g. \\\servername\myoutputfolder) to see if there is metadata harvested.
