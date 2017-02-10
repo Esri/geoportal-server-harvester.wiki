@@ -56,7 +56,6 @@ This page contain description for input brokers and output brokers.
   * _User name:_
   * _User password:_
   * _Perform cleanup:_
-  
   * **Note:** 
     * The Portal for ArcGIS site need to be registered with the Java keystore on the harvester server.
     * Only those metadata with valid url(s) inside will be harvested to Portal for ArcGIS.
