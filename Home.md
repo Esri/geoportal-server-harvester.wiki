@@ -7,7 +7,7 @@ Welcome to the geoportal-server-harvester wiki!
   * [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
 
 ##Installation
-  * [Installation-guide](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
+  * [Installation guide](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
 
 ##Usage
   * [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
