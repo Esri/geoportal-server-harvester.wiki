@@ -1,17 +1,17 @@
 Welcome to the geoportal-server-harvester wiki!
 
-##Releases and Downloads
+###Releases and Downloads
   * 2.0.0 - coming soon
 
-##Features  
+###Features  
   * [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
 
-##Installation
+###Installation
   * [Installation guide](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
 
-##Usage
+###Usage
   * [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
   * [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers)
   
-##Command Line Interface
+###Command Line Interface
   * [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
