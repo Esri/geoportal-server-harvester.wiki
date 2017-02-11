@@ -73,4 +73,4 @@ This page contains description for input brokers and output brokers.
   * _Root folder:_ Example: \\\servername\outputfolder
   * _Perform cleanup:_
   * **Note:**
-     * The folder need to have write permission for Tomcat.
+     * The folder need to have write permission for Java Application Server (e.g. Tomcat).
