@@ -20,7 +20,11 @@ This page contains description for input brokers and output brokers.
   * _Title:_
   * _URL:_ Example: http://opendata.aragon.es/
   * _API Key:_
-  
+
+###Migration Tool
+  * Title: frommygeoportal1
+  * JNDI: the name of JNDI defined previously (e.g. jdbc/gpt)
+    
 ###UNC Path
   * _Title:_
   * _Root Folder:_ Example: \\\servername\metadatat\iso19115
