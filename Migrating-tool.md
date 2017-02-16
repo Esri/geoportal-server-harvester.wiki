@@ -10,13 +10,13 @@ Using the harvester tool, you can migrate metadata records from geoportal server
 **1. Define JNDI connection**
   * Go to the Harvester META-INF folder (e.g. C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\harvester\META-INF)
   * Open context.xml
-  * Enter JNDI info to the geoportal 1.2.x database, below is an example
+  * Enter JNDI info for the geoportal 1.2.x database, below is an example:
   
 ```
   <Context path="/harvester">
           <Resource name="jdbc/gpt" auth="Container" type="javax.sql.DataSource"
                  driverClassName="org.postgresql.Driver"
-                 url="jdbc:postgresql://gptsrv12r2:5432/postgres"
+                 url="jdbc:postgresql://gpt1:5432/postgres"
                  username="geoportal"
                  password="*****"
                  maxActive="20"
