@@ -7,6 +7,7 @@ Using the harvester tool, you can migrate metadata records from geoportal server
   * There is a working Geoportal 2.5.x instance
   * There is a working Harvester 2.x instance
 
+###Steps:
 **1. Define JNDI connection**
   * Go to the Harvester META-INF folder (e.g. C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\harvester\META-INF)
   * Open context.xml
