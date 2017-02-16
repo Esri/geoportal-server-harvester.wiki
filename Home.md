@@ -12,6 +12,7 @@ Welcome to the geoportal-server-harvester wiki!
 ###Usage
   * [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
   * [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers)
+  * [Migration tool](https://github.com/Esri/geoportal-server-harvester/wiki/Migration-tool)
   
 ###Command Line Interface
   * [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
