@@ -11,7 +11,8 @@ Using the harvester tool, you can migrate metadata records from geoportal server
   * Go to the Harvester META-INF folder (e.g. C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\harvester\META-INF)
   * Open context.xml
   * Enter JNDI info to the geoportal 1.2.x database, below is an example
-  ```
+  
+```
   <Context path="/harvester">
           <Resource name="jdbc/gpt" auth="Container" type="javax.sql.DataSource"
                  driverClassName="org.postgresql.Driver"
@@ -66,4 +67,4 @@ Using the harvester tool, you can migrate metadata records from geoportal server
   * Open geoportal 2 instance (e.g. http://gpt1:8080/geoportal2/) and do a search to see if the metadata is harvested.
   
 **Note**
-  * When running the migration tool, the metadata from geoportal 1.x will be harvested to geoportal 2, the registered sites defined in geoportal 1.x will be migrated as input brokers in harvester, if use want to harvest from those sites after migration, user can create tasks to associate those input brokers and geoportal 2 output brokers, and either schedule it to run regularly or run it manually.       
+  * When running the migration tool, while the metadata from geoportal 1.x will be harvested to geoportal 2, the registered sites defined in geoportal 1.x will be migrated as input brokers in harvester, if use want to harvest from those sites after migration, user can create tasks to associate those input brokers and geoportal 2 output broker, and either schedule the task to run regularly or run it manually.       
