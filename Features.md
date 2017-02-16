@@ -5,6 +5,7 @@ Following is a list of features for the Geoportal Server harvester:
 **1. Support harvesting from a variety of source types:**
   * ArcGIS Server services
   * Portal for ArcGIS/ArcGIS Online
+  * Geoportal Server 1.x (Migration tool)  
   * Geoportal Server 2.0
   * CSW 2.0.2
   * CKAN 1.1
