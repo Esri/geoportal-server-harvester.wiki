@@ -40,7 +40,7 @@ Using the harvester tool, you can migrate metadata records from geoportal server
   * Click "Brokers" on the left > Output brokers > Add
   * Select a broker type (e.g. Geoportal Server 2.x)
   * Enter necessary information, e.g.
-    * Title: myoutputfolder
+    * Title: myoutputgeoportal2
     * URL: url to the geoportal 2 instance, e.g. http://gpt1:8080/geoportal2
     * User name:
     * User password:
