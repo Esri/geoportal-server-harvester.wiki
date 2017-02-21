@@ -25,3 +25,6 @@ Following is a list of features for the Geoportal Server harvester:
   * Deploy and run as a web application inside Java web server like Apache Tomcat, Oracle Glassfish, etc.
   * Deploy and run as a web application as part of geoportal server 2.x to leverage geoportal server authentication capabilities
   * Run as standalone, command line Java application
+  
+**5. Other:**
+  * Migration tool for migrating from Geoportal 1.2.x to Geoportal 2.5.x
