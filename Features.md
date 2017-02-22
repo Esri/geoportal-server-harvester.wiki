@@ -6,14 +6,14 @@ Following is a list of features for the Geoportal Server harvester:
   * ArcGIS Server services
   * Portal for ArcGIS/ArcGIS Online
   * Geoportal Server 1.x (Migration tool)  
-  * Geoportal Server 2.0
+  * Geoportal Server 2.x
   * CSW 2.0.2
   * CKAN 1.1
   * WAF (Web Accessible Folder)
   * Files Stored on a local folder
                 
 **2. Support harvesting to multiple destination repository types:**
-  * Geoportal Server 2.0
+  * Geoportal Server 2.x
   * Local folder
   * Portal for ArcGIS/ArcGIS Online
 
