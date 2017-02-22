@@ -1,7 +1,7 @@
 Welcome to the geoportal-server-harvester wiki!
 
 ###Releases and Downloads
-  * 2.0.0 - coming soon
+  * 2.5.0 - Released February 22, 2017, click [here](https://github.com/Esri/geoportal-server-harvester/releases) for release notes and downloads.  
 
 ###Features  
   * [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
