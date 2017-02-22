@@ -16,5 +16,5 @@
   * JRE or JDK 8.x
   
 ###Installation steps
-  * Copy harvester.war to a destination folder
+  * Copy harvest.jar to a destination folder
   * Follow instructions in [Command line interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface) to run the tool.
