@@ -1,4 +1,4 @@
-##Harvester Quick Start Guide
+## Harvester Quick Start Guide
 
 Using harvesting CSW records to a local folder as an example for a quick start guide for using Geoportal harvester, following are the steps: 
 
