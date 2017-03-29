@@ -1,20 +1,20 @@
-##Option 1 - As Web application
+## Option 1 - As Web application
 
-###Installation prerequisites
+### Installation prerequisites
   * A Java Application Server such as Tomcat 8.x installed if you want to use Harvester as a web application
   * A Geoportal 2.5.x instance if you plan to harvest to Geoportal 2.x
   
-###Installation steps
+### Installation steps
   * Deploy harvester.war to Tomcat (e.g. drop harvester.war into Tomcat webapps folder)
   * Restart Tomcat if necessary
   * Open Harvester application (e.g. http://localhost:8080/harvester)
   * Run quick smoke test by following steps in [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
 
 
-##Option 2 - As stand alone application
-###Prerequisites
+## Option 2 - As stand alone application
+### Prerequisites
   * JRE or JDK 8.x
   
-###Installation steps
+### Installation steps
   * Copy harvest.jar to a destination folder
   * Follow instructions in [Command line interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface) to run the tool.

@@ -1,13 +1,13 @@
-##Migrating From Geoportal 1.x to Geoportal 2.x
+## Migrating From Geoportal 1.x to Geoportal 2.x
 
 Using the harvester tool, you can migrate metadata records from geoportal server 1.x to geoportal 2.x, following are the details:
 
-###Assumptions:
+### Assumptions:
   * There is a working Geoportal 1.2.x database
   * There is a working Geoportal 2.5.x instance
   * There is a working Harvester 2.x instance
 
-###Steps:
+### Steps:
 **1. Define JNDI connection**
   * Go to the Harvester META-INF folder (e.g. C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\harvester\META-INF)
   * Open context.xml

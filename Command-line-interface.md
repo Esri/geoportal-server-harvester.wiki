@@ -1,8 +1,8 @@
-##Harvester Command Line Interface
+## Harvester Command Line Interface
 
 Command Line Interface application is a Java application designed to run harvesting tasks outside harvester web application. It might be usefull for any use case when the harvesting job shall be integrated with the operating system, for example to schedule job through Unix cron tab mechanism.
 
-###General syntax:
+### General syntax:
 ```
 java -jar harvest.jar [options] [-file <file>] | [-task <task definition>]
 ```
@@ -19,8 +19,8 @@ where:
    -f,--file <arg>: to perform harvesting by the task defined in a file, you can either use a file exported from the harvester application or create the file manually.  
    -t,--task <task definition>:  to perform harvesting by the task defined at the command line, this will be involve entering all parameters of the task.   
 ```	
-###Task definition syntax:   
-####The task definition is a JSON syntax like the following:   
+### Task definition syntax:   
+#### The task definition is a JSON syntax like the following:   
 ```
 {
 	"source" : {
@@ -45,7 +45,7 @@ where:
 }
 ```
 
-####Following is a task definition example: 
+#### Following is a task definition example: 
  
 ```
 {
@@ -74,7 +74,7 @@ where:
 	"ignoreReobots" : true
 }
 ```
-####Note: 
+#### Note: 
   * With the -t option,  user should supply command line with the task definition rather than path to that task definition file, so:
 
    ```
@@ -96,9 +96,9 @@ where:
    java –jar harvest.jar –t “{““source””: {}, ““destinations””: []}”
    ```
    
-###Type of the adaptors and their parameters:  
+### Type of the adaptors and their parameters:  
 
-####Input adaptors:  
+#### Input adaptors:  
 ```
 WAF - web accessible folder,  
 	"waf-host-url" - harvesting root URL  
@@ -130,7 +130,7 @@ CKAN - CKAN
 	"ckan-host-url" - CKAN host URL  
 	"ckan-apikey" - CKAN API key (optional)  
 ```	
-####Output adaptors:
+#### Output adaptors:
 ```  
 FOLDER - local folder  
 	"folder-root-folder" - root folder  

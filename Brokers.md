@@ -1,59 +1,59 @@
 This page contains description for input brokers and output brokers.
 
-##Input brokers
+## Input brokers
 
-###Portal for ArcGIS
+### Portal for ArcGIS
   * _Title:_ 
   * _URL:_ Example: http://www.arcgis.com, https://gpt1.esri.com/arcgis
   * _Folder:_ Name or id of a folder in Portal for ArcGIS/ArcGIS Online
   * _User name:_
   * _User password:_
 
-###Catalogue Service For The Web (CSW)
+### Catalogue Service For The Web (CSW)
   * _Title:_
   * _URL:_ Example: https://gis.ncdc.noaa.gov/geoportal/csw
   * _User name:_
   * _User password:_
   * _Profile:_
   
-###CKAN
+### CKAN
   * _Title:_
   * _URL:_ Example: http://opendata.aragon.es/
   * _API Key:_
 
-###Migration Tool
+### Migration Tool
   * Title: frommygeoportal1
   * JNDI: the name of JNDI defined previously (e.g. jdbc/gpt)
     
-###UNC Path
+### UNC Path
   * _Title:_
   * _Root Folder:_ Example: \\\servername\metadatat\iso19115
   * _Pattern:_
   
-###ArcGIS Server Services
+### ArcGIS Server Services
   * _Title:_
   * _URL:_ Example: http://maps.vcgi.org/arcgis
   * _User name:_
   * _User password:_
   * _Enable layers:_
   
-###Web Accessible Folder
+### Web Accessible Folder
   * _Title:_
   * _URL:_ Example: https://thor-f5.er.usgs.gov/ngtoc/metadata/waf/elevation/1-9_arc-second/img/
   * _Pattern:_
   * _User name:_
   * _User password:_
   
-###Geoportal Server 2.x
+### Geoportal Server 2.x
   * _Title:_
   * _URL:_ Example: http://gpt1.esri.com:8080/geoportal
   * _User name:_
   * _User password:_
   * _Index:_
 
-##Output brokers
+## Output brokers
 
-###Portal for ArcGIS
+### Portal for ArcGIS
   * _Title:_
   * _URL:_ Example: http://www.arcgis.com, https://gpt1.esri.com/arcgis
   * _Folder:_  Name or id of a folder in ArcGIS Portal/ArcGIS Online
@@ -64,7 +64,7 @@ This page contains description for input brokers and output brokers.
     * The Portal for ArcGIS site need to be registered with the Java keystore on the harvester server.
     * Only those metadata with valid url(s) inside will be harvested to Portal for ArcGIS.
   
-###Geoportal Server 2.x
+### Geoportal Server 2.x
   * _Title:_
   * _URL:_ Example: http://gpt1:8080/geoportal
   * _User name:_
@@ -72,7 +72,7 @@ This page contains description for input brokers and output brokers.
   * _Index:_
   * _Perform cleanup:_
         
-###Folder
+### Folder
   * _Title:_
   * _Root folder:_ Example: \\\servername\outputfolder
   * _Perform cleanup:_
