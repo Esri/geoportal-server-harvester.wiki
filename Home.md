@@ -4,15 +4,16 @@ Welcome to the geoportal-server-harvester wiki!
   * 2.5.0 - Released February 22, 2017, click [here](https://github.com/Esri/geoportal-server-harvester/releases) for release notes and downloads.  
 
 ### Features  
-  * [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
+  * Features supported by Geoportal Server Harvester - [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
 
 ### Installation
-  * [Installation guide](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
+  * How to install Geoportal Server Harvester - [Installation guide](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
 
 ### Usage
-  * [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
-  * [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers)
-  * [Migration tool](https://github.com/Esri/geoportal-server-harvester/wiki/Migration-tool)
+  * How to use Geoportal Server Harvester - [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
+  * How to define input and output brokers - [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers)
+  * How to define and manage harvesting tasks - [Tasks](https://github.com/Esri/geoportal-server-harvester/wiki/Tasks)
+  * How to migrate from Geoportal Server 1.2.x - [Migration tool](https://github.com/Esri/geoportal-server-harvester/wiki/Migration-tool)
   
 ### Command Line Interface
-  * [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
+  * How to run Geoportal Server Harvester from command line - [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
