@@ -4,9 +4,9 @@ This page contains description for Harvester Tasks.
 The "Task" page defines and manages all the harvesting tasks.
 
 ### Add a new task
-  * Click on "Add" button.
+  * Click on "Add" button within the "Tasks" page.
   * Select an input broker that was defined earlier through [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers).
-  * Select an output broker that was defined through [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers). If you would like to harvest to multiple destination, You can select multiple output brokers, for example: you can harvest to a geoportal server 2.x instance as well as to a local folder at the same time.
+  * Select an output broker that was defined through [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers). If you would like to harvest to multiple destination, you can select multiple output brokers, for example: harvesting to a geoportal server 2.x instance as well as to a local folder at the same time.
   * Click "Submit" button to add the new task.
 
 ### Import a task
@@ -29,7 +29,7 @@ Following are the actions that can be performed on individual harvesting tasks:
   
 ### export
   * From the tasks page, click on the "export" link for an individual task to export the task.
-  * The task will be exported to a json file, the file can be imported later to the same or a different harvester instance, thus avoiding the need to define the harvest task again.
+  * The task will be exported to a json file, the file can be imported later to the same or a different harvester instance (e.g. give to someone else to perform the harvesting task), thus avoiding the need to define the harvest task again.
   
 ### remove
   * Click the "remove" link for an individual task on the "Tasks" page to remove the task from the tasks list.
