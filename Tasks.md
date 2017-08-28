@@ -18,7 +18,7 @@ The "Task" page defines and manages all the harvesting tasks.
 Following are the actions that can be performed on individual harvesting tasks:
     
 ### run
-  * Click the "run" link for an individual task on the "Tasks" page to run the task immediately, you can check the progress and status of the job by clicking on the "Home" page.
+  * Click the "run" link for an individual task on the "Tasks" page to run the task immediately, you can check the progress and status of the job by clicking on the "Home" page, you can also cancel a task by clicking on "cancel" link for the task.
   
 ### schedule
   * Click the "schedule" link for an individual task on the "Tasks" page to schedule the task to run at a future date/time.
