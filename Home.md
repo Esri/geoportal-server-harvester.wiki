@@ -15,7 +15,7 @@ Geoportal Server Harvester let you harvest metadata from many different sources 
   * How to use Geoportal Server Harvester - [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
   * How to define input and output brokers - [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers)
   * How to define and manage harvesting tasks - [Tasks](https://github.com/Esri/geoportal-server-harvester/wiki/Tasks)
-  * How to migrate from Geoportal Server 1.2.x - [Migration tool](https://github.com/Esri/geoportal-server-harvester/wiki/Migration-tool)
+  * How to migrate metadata from Geoportal Server 1.2.x - [Migration tool](https://github.com/Esri/geoportal-server-harvester/wiki/Migration-tool)
   
 ### Command Line Interface
   * How to run Geoportal Server Harvester from command line - [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
