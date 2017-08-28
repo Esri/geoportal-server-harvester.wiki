@@ -25,7 +25,7 @@ Following are the actions that can be performed on individual harvesting tasks:
   * There are two options: 
     * Harvest at: to harvest at a particular time. 
     * Harvest periodically: to define the frequency of the harvesting task. 
-  * Click "Submit" button to schedule the task. After the task has been scheduled, it will appear in the "Scheduled processes" section in the "Home" page.
+  * Click "Submit" button to schedule the task. After the task has been scheduled, it will appear in the "Scheduled processes" section on the "Home" page.
   
 ### export
   * From the tasks page, click on the "export" link for an individual task to export the task.
