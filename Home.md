@@ -19,3 +19,6 @@ Geoportal Server Harvester let you harvest metadata from many different sources 
   
 ### Command Line Interface
   * How to run Geoportal Server Harvester from command line - [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
+  
+### Development Topics
+  * How to Setup Harvester in an IDE - [Setup Harvester in IDE](https://github.com/Esri/geoportal-server-harvester/wiki/Setup-Harvester-in-IDE)  
