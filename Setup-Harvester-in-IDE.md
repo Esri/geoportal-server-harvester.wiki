@@ -35,6 +35,8 @@ In Progress
     * Right click on the module > properties > verify the parameters are correct (e.g. value for "Run" is pointing to the Tomcat Server) > Ok
     * Open a source file and make necessary edits/set breakpoints for debugging
     * Right click on the module > Debug to run through the debug process 
+    * **Note:** 
+      * A description for each module is available in the description element of the module pom.xml.    
   * Recompile the entire project
     * After all the edits are complete, recompile the entire project following steps in "Build the project" section above 
     * Retrieve the output (e.g. NetBeansProjects\geoportal-server-harvester\geoportal-application\geoportal-harvester-war\target\geoportal-harvester-war-2.5.1-SNAPSHOT.war) for distribution/deployment/testing.    
