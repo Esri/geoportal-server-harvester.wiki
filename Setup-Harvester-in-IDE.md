@@ -16,7 +16,7 @@ In Progress
     * Copy github repository url (e.g. https://github.com/Esri/geoportal-server-harvester.git)
     * Within NetBeans, go to menu Team > Git > Clone
     * Paste the URL to the Repository URL field
-    * Enter github user and password for github
+    * Enter github user and password
     * Set the destination folder for the local repository
     * Select which remote branch to be cloned > Next
     * Click on "Finish" to clone the repository
