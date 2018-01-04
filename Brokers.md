@@ -11,6 +11,7 @@ This page contains description for input brokers and output brokers.
 
   * **Note:** 
     * You can customize the type of records to be harvested by changing config.properties in xxx, the list of item types is from http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/Items_and_item_types/02r3000000ms000000/
+    * Start from 2.5.1, it supports harvesting anonymous/public items if no user name/password are specified.
 
 
 ### Catalogue Service For The Web (CSW)
