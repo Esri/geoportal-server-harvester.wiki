@@ -9,6 +9,9 @@ This page contains description for input brokers and output brokers.
   * _User name:_
   * _User password:_
 
+  * **Note:** 
+    * The Portal for ArcGIS site need to be registered with the Java keystore on the harvester server.
+
 ### Catalogue Service For The Web (CSW)
   * _Title:_
   * _URL:_ Example: https://gis.ncdc.noaa.gov/geoportal/csw
