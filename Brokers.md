@@ -21,6 +21,13 @@ This page contains description for input brokers and output brokers.
   * _URL:_ Example: http://opendata.aragon.es/
   * _API Key:_
 
+### DATA.GOV
+  * _Title:_
+  * _URL:_ The default is https://catalog.data.gov/
+  * _XML URL:_ The default is https://catalog.data.gov/harvest/object/
+  * _Object Id:_ The default is harvest_object_id
+  * _API Key:_
+
 ### Migration Tool
   * Title: frommygeoportal1
   * JNDI: the name of JNDI defined previously (e.g. jdbc/gpt)
