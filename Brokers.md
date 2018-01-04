@@ -10,7 +10,7 @@ This page contains description for input brokers and output brokers.
   * _User password:_
 
   * **Note:** 
-    * You can customize the type of records to be harvested by changing config.properties in xxx, the list of item types is from http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/Items_and_item_types/02r3000000ms000000/
+    * You can customize the type of records to be harvested by changing config.properties within C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\harvester\WEB-INF\lib\geoportal-commons-agp-client-2.5.1-SNAPSHOT.jar, the list of item types is from http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/Items_and_item_types/02r3000000ms000000/
     * Start from 2.5.1, it supports harvesting anonymous/public items if no user name/password are specified.
 
 
