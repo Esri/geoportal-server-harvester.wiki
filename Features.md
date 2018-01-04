@@ -9,6 +9,7 @@ Following is a list of features for the Geoportal Server harvester:
   * Geoportal Server 2.x
   * CSW 2.0.2
   * CKAN 1.1
+  * DATA.GOV
   * WAF (Web Accessible Folder)
   * Files Stored on a local folder
                 
