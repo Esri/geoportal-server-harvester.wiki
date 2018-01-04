@@ -10,7 +10,8 @@ This page contains description for input brokers and output brokers.
   * _User password:_
 
   * **Note:** 
-    * The Portal for ArcGIS site need to be registered with the Java keystore on the harvester server.
+    * You can customize the type of records to be harvested by changing config.properties in xxx, the list of item types is from http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/Items_and_item_types/02r3000000ms000000/
+
 
 ### Catalogue Service For The Web (CSW)
   * _Title:_
