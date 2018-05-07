@@ -14,6 +14,11 @@ This page contains description for input brokers and output brokers.
     * Start from 2.5.1, it supports harvesting anonymous/public items if no user name/password are specified.
 
 
+
+### Sink Folder
+  * _Title:_ 
+  * _Drop Folder:_ It is the folder where the metadata is at, example: C:\sink. A good use of sink folder is to batch export all metadata in a geodatabase to the sink folder, then harvest/sync the metadata from the sink folder to geoportal.
+
 ### Catalogue Service For The Web (CSW)
   * _Title:_
   * _URL:_ Example: https://gis.ncdc.noaa.gov/geoportal/csw
