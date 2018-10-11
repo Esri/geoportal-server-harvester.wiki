@@ -68,7 +68,7 @@ This page contains description for input brokers and output brokers.
   * _User password:_
   * _Index:_
 
-### Geoportal Server 2.x
+### OAI-PMH
   * _Title:_
   * _URL:_ Example: http://www.wis-jma.go.jp/meta/oaiprovider.jsp
   * _Prefix:_iso19139
