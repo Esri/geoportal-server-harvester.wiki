@@ -10,6 +10,10 @@
   * Open Harvester application (e.g. http://localhost:8080/harvester)
   * Run quick smoke test by following steps in [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
 
+### Custom configuration - security
+Similar to Geoportal, you can configure various authentication options such as simple, LDAP, OAuth2 in Harvester. The main configuration file for security is  [Tomcat8]\webapps\harvester\WEB-INF\classes\config\app-security.xml.
+ * To configure Harvester to use simple authentication, see [Security configuration simple](https://github.com/Esri/geoportal-server-catalog/wiki/Security-configuration-Simple)
+ * To configure Harvester to use LDAP authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-catalog/wiki/Security-configuration-LDAP)
 
 ## Option 2 - As stand alone application
 ### Prerequisites
