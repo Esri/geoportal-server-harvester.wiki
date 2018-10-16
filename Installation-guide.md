@@ -11,7 +11,27 @@
   * Run quick smoke test by following steps in [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
 
 ### Custom configuration - security
-Start from 2.6.1, similar to Geoportal, you can configure various authentication options such as simple, LDAP, OAuth2 in Harvester. The main configuration file for security is  [Tomcat8]\webapps\harvester\WEB-INF\classes\config\app-security.xml.
+Start from 2.6.1, you can configure various authentication options such as simple, LDAP, OAuth2 in Harvester. to turn on security
+ * In harvester\WEB-INF\web.xml:20 – uncomment springSecurityFilterChain filter
+ ```
+   <filter>
+    <filter-name>springSecurityFilterChain</filter-name>
+    <filter-class>org.springframework.web.filter.DelegatingFilterProxy</filter-class>
+    <async-supported>true</async-supported>
+  </filter>
+  <filter-mapping>
+    <filter-name>springSecurityFilterChain</filter-name>
+    <url-pattern>/*</url-pattern>
+    <dispatcher>ERROR</dispatcher>
+    <dispatcher>REQUEST</dispatcher>
+  </filter-mapping>
+ ```
+ * In harvester\hrv\ui\main\templates\Header.html, change “display” style from "none" to "block"
+ * Decide upon minimum permission required to access application (default: PUBLISHER), and update value in harvester\WEB-INF\classes\config\app-security.xml.
+ ```
+    <security:intercept-url pattern="/login.html" access="permitAll" />
+    <security:intercept-url pattern="/**" access="hasRole('PUBLISHER')" />
+ ```  
  * To configure Harvester to use simple authentication, see [Security configuration simple](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-Simple)
  * To configure Harvester to use LDAP authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-LDAP)
 
