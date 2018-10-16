@@ -11,7 +11,7 @@
   * Run quick smoke test by following steps in [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
 
 ### Custom configuration - security
-Start from 2.6.1, you can configure various authentication options such as simple, LDAP, OAuth2 in Harvester. to turn on security
+Starting from 2.6.1, you can configure various authentication options such as simple, LDAP, OAuth2 in Harvester. to turn on security
  * In harvester\WEB-INF\web.xml:20 – uncomment springSecurityFilterChain filter
  ```
    <filter>
@@ -27,7 +27,7 @@ Start from 2.6.1, you can configure various authentication options such as simpl
   </filter-mapping>
  ```
  * In harvester\hrv\ui\main\templates\Header.html, change “display” style from "none" to "block"
- * Decide upon minimum permission required to access application (default: PUBLISHER), and update value in harvester\WEB-INF\classes\config\app-security.xml.
+ * Decide upon minimum permission required to access application (default: PUBLISHER), and update value in harvester\WEB-INF\classes\config\app-security.xml accordingly.
  ```
     <security:intercept-url pattern="/login.html" access="permitAll" />
     <security:intercept-url pattern="/**" access="hasRole('PUBLISHER')" />
