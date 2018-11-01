@@ -2,22 +2,12 @@ This page contains description for input brokers and output brokers.
 
 ## Input brokers
 
-### Portal for ArcGIS
-  * _Title:_ 
-  * _URL:_ Example: http://www.arcgis.com, https://gpt1.esri.com/arcgis
-  * _Folder:_ Name or id of a folder in Portal for ArcGIS/ArcGIS Online
+### ArcGIS Server Services
+  * _Title:_
+  * _URL:_ Example: http://maps.vcgi.org/arcgis
   * _User name:_
   * _User password:_
-
-  * **Note:** 
-    * You can customize the type of records to be harvested by changing config.properties within C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\harvester\WEB-INF\lib\geoportal-commons-agp-client-2.5.1-SNAPSHOT.jar, the list of item types is from http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/Items_and_item_types/02r3000000ms000000/
-    * Start from 2.5.1, it supports harvesting anonymous/public items if no user name/password are specified.
-
-
-
-### Sink Folder
-  * _Title:_ 
-  * _Drop Folder:_ It is the folder where the metadata is at, example: C:\sink. A good use of sink folder is to batch export all metadata in a geodatabase to the sink folder, then harvest/sync the metadata from the sink folder to geoportal using harvester.
+  * _Enable layers:_
 
 ### Catalogue Service For The Web (CSW)
   * _Title:_
@@ -38,21 +28,42 @@ This page contains description for input brokers and output brokers.
   * _Object Id:_ The default is harvest_object_id
   * _API Key:_
 
+### Geoportal Server 2.x
+  * _Title:_
+  * _URL:_ Example: http://gpt1.esri.com:8080/geoportal
+  * _User name:_
+  * _User password:_
+  * _Index:_
+  
 ### Migration Tool
   * Title: frommygeoportal1
   * JNDI: the name of JNDI defined previously (e.g. jdbc/gpt)
+
+### OAI-PMH
+  * _Title:_
+  * _URL:_ Example: http://www.wis-jma.go.jp/meta/oaiprovider.jsp
+  * _Prefix:_iso19139
+  * _Set:_WIS-CATALOGUE
+  
+### Portal for ArcGIS
+  * _Title:_ 
+  * _URL:_ Example: http://www.arcgis.com, https://gpt1.esri.com/arcgis
+  * _Folder:_ Name or id of a folder in Portal for ArcGIS/ArcGIS Online
+  * _User name:_
+  * _User password:_
+
+  * **Note:** 
+    * You can customize the type of records to be harvested by changing config.properties within C:\Program Files\Apache Software Foundation\Tomcat 8.0\webapps\harvester\WEB-INF\lib\geoportal-commons-agp-client-2.5.1-SNAPSHOT.jar, the list of item types is from http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#/Items_and_item_types/02r3000000ms000000/
+    * Start from 2.5.1, it supports harvesting anonymous/public items if no user name/password are specified.
+
+### Sink Folder
+  * _Title:_ 
+  * _Drop Folder:_ It is the folder where the metadata is at, example: C:\sink. A good use of sink folder is to batch export all metadata in a geodatabase to the sink folder, then harvest/sync the metadata from the sink folder to geoportal using harvester.
     
 ### UNC Path
   * _Title:_
   * _Root Folder:_ Example: \\\servername\metadatat\iso19115
   * _Pattern:_
-  
-### ArcGIS Server Services
-  * _Title:_
-  * _URL:_ Example: http://maps.vcgi.org/arcgis
-  * _User name:_
-  * _User password:_
-  * _Enable layers:_
   
 ### Web Accessible Folder
   * _Title:_
@@ -60,19 +71,6 @@ This page contains description for input brokers and output brokers.
   * _Pattern:_
   * _User name:_
   * _User password:_
-  
-### Geoportal Server 2.x
-  * _Title:_
-  * _URL:_ Example: http://gpt1.esri.com:8080/geoportal
-  * _User name:_
-  * _User password:_
-  * _Index:_
-
-### OAI-PMH
-  * _Title:_
-  * _URL:_ Example: http://www.wis-jma.go.jp/meta/oaiprovider.jsp
-  * _Prefix:_iso19139
-  * _Set:_WIS-CATALOGUE
 
 ## Output brokers
 
