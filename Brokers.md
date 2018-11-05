@@ -1,5 +1,7 @@
 This page contains description for input brokers and output brokers.
 
+In Progress
+
 ## Input brokers
 
 ### ArcGIS Server Services
@@ -34,7 +36,24 @@ This page contains description for input brokers and output brokers.
   * _User name:_
   * _User password:_
   * _Index:_
-  
+
+### JDBC database
+  * _Title:_
+  * _Driver class name:_ Example: for Microsoft SQL Server: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  * _Connection string:_ Example: jdbc:sqlserver://servername:1433;databaseName=dbname
+  * _User name:_ username
+  * _Password:_ password
+  * _Table name or SQL SELECT statement:_ It can be either the table name in the database or a SQL select statement
+  * _Primary key column:_ Primary key of the table
+  * _Title column:_ Column that contains title information for the record
+  * _Description column:_ Column that contains a description for the record
+  * _Column names mapping:_ it is a mapping tells which field to use to harvest as xml, example: "documentation: _xml" indicates the documentation field would be harvested as xml.
+
+  * **Note:** 
+    * This broker can be used to harvest information from database tables, it can also be used to harvest metadata from an enterprise geodatabase for tables and feature classes.
+    * To harvest metadata from geodatabase, the table needs to be gdb_items in the geodatabase, example:  sde.gdb_items or select uuid,name, physicalname, documentation from sde.gdb_items, and for Column names mapping, use value: "documentation: _xml".
+    * jdbc driver for the related database has to there (e.g. in C:\Program Files\Apache Software Foundation\Tomcat 8.5\lib).
+      
 ### Migration Tool
   * Title: frommygeoportal1
   * JNDI: the name of JNDI defined previously (e.g. jdbc/gpt)
@@ -42,8 +61,8 @@ This page contains description for input brokers and output brokers.
 ### OAI-PMH
   * _Title:_
   * _URL:_ Example: http://www.wis-jma.go.jp/meta/oaiprovider.jsp
-  * _Prefix:_iso19139
-  * _Set:_WIS-CATALOGUE
+  * _Prefix:_ iso19139
+  * _Set:_ WIS-CATALOGUE
   
 ### Portal for ArcGIS
   * _Title:_ 
@@ -74,6 +93,24 @@ This page contains description for input brokers and output brokers.
 
 ## Output brokers
 
+### Folder
+  * _Title:_
+  * _Root folder:_ Example: \\\servername\outputfolder
+  * _Perform cleanup:_
+  * **Note:**
+     * The folder need to have write permission for Java Application Server (e.g. Tomcat).
+
+### Geoportal Server 2.x
+  * _Title:_
+  * _URL:_ Example: http://gpt1:8080/geoportal
+  * _User name:_
+  * _User password:_
+  * _Index:_
+  * _Perform cleanup:_ 
+  * _Accept XML:_  Indicate it will process XML only, if the input broker only contain json records, it will not be harvested.
+  * _Accept JSON:_ Indicate it will process JSON
+  * _Translate PDFs:_ 
+        
 ### Portal for ArcGIS
   * _Title:_
   * _URL:_ Example: http://www.arcgis.com, https://gpt1.esri.com/arcgis
@@ -84,18 +121,3 @@ This page contains description for input brokers and output brokers.
   * **Note:** 
     * The Portal for ArcGIS site need to be registered with the Java keystore on the harvester server.
     * Only those metadata with valid url(s) inside will be harvested to Portal for ArcGIS.
-  
-### Geoportal Server 2.x
-  * _Title:_
-  * _URL:_ Example: http://gpt1:8080/geoportal
-  * _User name:_
-  * _User password:_
-  * _Index:_
-  * _Perform cleanup:_
-        
-### Folder
-  * _Title:_
-  * _Root folder:_ Example: \\\servername\outputfolder
-  * _Perform cleanup:_
-  * **Note:**
-     * The folder need to have write permission for Java Application Server (e.g. Tomcat).
