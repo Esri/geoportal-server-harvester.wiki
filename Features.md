@@ -13,6 +13,9 @@ Following is a list of features for the Geoportal Server harvester:
   * WAF (Web Accessible Folder)
   * Files Stored on a local folder
   * OAI-PMH
+  * Database tables
+  * Metadata for feature class and tables in an enterprise geodatabase
+
                 
 **2. Support harvesting to multiple destination repository types:**
   * Geoportal Server 2.x
