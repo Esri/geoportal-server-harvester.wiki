@@ -11,7 +11,7 @@ Following is a list of features for the Geoportal Server harvester:
   * CKAN 1.1
   * DATA.GOV
   * WAF (Web Accessible Folder)
-  * Files Stored on a local folder
+  * Files Stored on a local folder (include metadata and properties for other file types such as pdfs, doc, xls)
   * OAI-PMH
   * Database tables
   * Metadata for feature class and tables in an enterprise geodatabase
