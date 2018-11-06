@@ -40,9 +40,9 @@ In Progress
 ### JDBC database
   * _Title:_
   * _Driver class name:_ Example: for Microsoft SQL Server: com.microsoft.sqlserver.jdbc.SQLServerDriver
-  * _Connection string:_ Example: jdbc:sqlserver://servername:1433;databaseName=dbname
-  * _User name:_ username
-  * _Password:_ password
+  * _Connection string:_ Example: for Microsoft SQL Server: jdbc:sqlserver://servername:1433;databaseName=dbname
+  * _User name:_ 
+  * _Password:_ 
   * _Table name or SQL SELECT statement:_ It can be either the table name in the database or a SQL select statement
   * _Primary key column:_ Primary key of the table
   * _Title column:_ Column that contains title information for the record
