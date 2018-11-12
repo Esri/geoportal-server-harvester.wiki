@@ -14,7 +14,7 @@ Following is a list of features for the Geoportal Server harvester:
   * CKAN 1.1
   * DATA.GOV
   * WAF (Web Accessible Folder)
-  * Metadata files (or property of files) in a local folder (include metadata and properties for other file types such as pdfs, doc, xls...)
+  * Metadata files in a local folder (it can also extract property of files for many file types such as pdfs, doc, xls, zip... and harvest as metadata)
                 
 **2. Support harvesting to multiple destination repository types:**
   * Geoportal Server 2.x
