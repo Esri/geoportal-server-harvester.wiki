@@ -2,18 +2,18 @@
 
 Following is a list of features for the Geoportal Server harvester:
 
-**1. Support harvesting from a variety of source types:**
+**1. Support harvesting from a variety of sources:**
   * ArcGIS Server services
   * Portal for ArcGIS/ArcGIS Online
   * Geoportal Server 1.x (Migration tool)  
   * Geoportal Server 2.x
   * Content from database tables
   * Metadata for feature class and tables in an enterprise geodatabase  
+  * OAI-PMH  
   * CSW 2.0.2
   * CKAN 1.1
   * DATA.GOV
   * WAF (Web Accessible Folder)
-  * OAI-PMH
   * Metadata files (or property of files) in a local folder (include metadata and properties for other file types such as pdfs, doc, xls...)
                 
 **2. Support harvesting to multiple destination repository types:**
