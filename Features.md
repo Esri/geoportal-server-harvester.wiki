@@ -7,15 +7,14 @@ Following is a list of features for the Geoportal Server harvester:
   * Portal for ArcGIS/ArcGIS Online
   * Geoportal Server 1.x (Migration tool)  
   * Geoportal Server 2.x
+  * Content from database tables
+  * Metadata for feature class and tables in an enterprise geodatabase  
   * CSW 2.0.2
   * CKAN 1.1
   * DATA.GOV
   * WAF (Web Accessible Folder)
-  * Files Stored on a local folder (include metadata and properties for other file types such as pdfs, doc, xls)
   * OAI-PMH
-  * Database tables
-  * Metadata for feature class and tables in an enterprise geodatabase
-
+  * Metadata files (or property of files) in a local folder (include metadata and properties for other file types such as pdfs, doc, xls...)
                 
 **2. Support harvesting to multiple destination repository types:**
   * Geoportal Server 2.x
