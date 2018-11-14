@@ -78,6 +78,8 @@ In Progress
 ### Sink Folder
   * _Title:_ 
   * _Drop Folder:_ It is the folder where the metadata is at, example: C:\sink. A good use of sink folder is to batch export all metadata in a geodatabase to the sink folder, then harvest/sync the metadata from the sink folder to geoportal using harvester.
+  * **Note:**
+     * If you use SINK folder as input broker, the task will keep running until you cancel it, the logic is that if user have a scheduled script/task that update the SINK folder periodically, those updates will automatically be harvested by the running harvester task.
     
 ### UNC Path
   * _Title:_
