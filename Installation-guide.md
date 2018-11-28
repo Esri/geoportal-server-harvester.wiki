@@ -35,11 +35,14 @@ Starting from 2.6.1, you can configure various authentication options such as si
  * To configure Harvester to use simple authentication, see [Security configuration simple](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-Simple)
  * To configure Harvester to use LDAP authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-LDAP)
 
-### Custom harvester to work in a disconnected environment
+### Configure harvester to work in a disconnected environment
+* Setup a local instance of ArcGIS JavaScript API
+  * Please visit https://developers.arcgis.com/javascript/3/jshelp/intro_accessapi.html for more information about the API, and download and installation instructions.
+* Setup a local instance of ArcGIS geometry service
 * Update ..\harvester\WEB-INF\classes\config\hrv.properties
   * Replace url for geometry service
 ```
-geometry.service.url=http://zguo:6080/arcgis/rest/services/Utilities/Geometry/GeometryServer
+geometry.service.url=http://servername/arcgis/rest/services/Utilities/Geometry/GeometryServer
 ```  
 * Update ..\harvester\index.html
   * Replace url to JavaScript API with local instance,  for example: https://servername/arcgis_js_api/library/3.22/3.22/ 
