@@ -45,13 +45,24 @@ Starting from 2.6.1, you can configure various authentication options such as si
 geometry.service.url=http://servername/arcgis/rest/services/Utilities/Geometry/GeometryServer
 ```  
 * Update ..\harvester\index.html
-  * Replace url to JavaScript API with local instance,  for example: https://servername/arcgis_js_api/library/3.22/3.22/ 
-```
+ ```
+before:
 	...
     <link rel="stylesheet" href="https://js.arcgis.com/3.22/esri/themes/calcite/dijit/calcite.css">
     <link rel="stylesheet" href="https://js.arcgis.com/3.22/esri/themes/calcite/esri/esri.css">
     ...
     <script src="//js.arcgis.com/3.22/"></script>
+    ...
+    <body class="calcite">
+after:
+	...
+    <link rel="stylesheet" href="http://servername/arcgis_js_api/library/3.22/3.22/dijit/themes/claro/claro.css">	
+	<link rel="stylesheet" href="http://servername/arcgis_js_api/library/3.22/3.22/esri/css/esri.css">
+    ...
+    <script src="//servername/arcgis_js_api/library/3.22/3.22/"></script>
+    ...    
+    <body class="calcite claro soria">    
+    
 ```
 ## Option 2 - As stand alone application
 ### Prerequisites
