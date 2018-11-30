@@ -12,7 +12,7 @@
 
 ### Custom configuration - security
 Starting from 2.6.1, you can configure various authentication options such as simple, LDAP in Harvester. To turn on security
- * In harvester\WEB-INF\web.xml:20 ñ uncomment springSecurityFilterChain filter
+ * In harvester\WEB-INF\web.xml:20 ‚Äì uncomment springSecurityFilterChain filter
  ```
    <filter>
     <filter-name>springSecurityFilterChain</filter-name>
@@ -26,7 +26,7 @@ Starting from 2.6.1, you can configure various authentication options such as si
     <dispatcher>REQUEST</dispatcher>
   </filter-mapping>
  ```
- * In harvester\hrv\ui\main\templates\Header.html, change ìdisplayî style from "none" to "block"
+ * In harvester\hrv\ui\main\templates\Header.html, change ‚Äúdisplay‚Äù style from "none" to "block"
  * Decide upon minimum permission required to access application (default: PUBLISHER), and update value in harvester\WEB-INF\classes\config\app-security.xml accordingly.
  ```
     <security:intercept-url pattern="/login.html" access="permitAll" />
@@ -61,7 +61,7 @@ after:
     ...
     <script src="//servername/arcgis_js_api/library/3.22/3.22/"></script>
     ...    
-    <body class="calcite claro soria">    
+    <body class="claro">    
     
 ```
 ## Option 2 - As stand alone application
