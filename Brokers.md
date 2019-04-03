@@ -53,6 +53,8 @@ In Progress
     * This broker can be used to harvest information from database tables, it can also be used to harvest metadata from an enterprise geodatabase for tables and feature classes.
     * To harvest metadata from geodatabase, the table needs to be gdb_items in the geodatabase, example:  sde.gdb_items or select uuid,name, physicalname, documentation from sde.gdb_items, and for Column names mapping, use value: "documentation: _xml".
     * jdbc driver for the related database has to there (e.g. in C:\Program Files\Apache Software Foundation\Tomcat 8.5\lib).
+    * This broker use SQL select statements entered by the user to retrieve information from database, use this feature with caution. If security is a top concern, you can disable this feature by commenting out the following in \harvester\WEB-INF\classes\config\hrv-beans.xml.
+`<bean class="com.esri.geoportal.harvester.jdbc.JdbcConnector"><constructor-arg value="${jdbc.script.enabled}"/></bean>`
       
 ### Migration Tool
   * Title: frommygeoportal1
