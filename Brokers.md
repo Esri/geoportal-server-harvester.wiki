@@ -30,6 +30,12 @@ In Progress
   * _Object Id:_ The default is harvest_object_id
   * _API Key:_
 
+### DCAT
+  * _Title:_
+  * _URL:_ Example: https://data.energystar.gov/data.json
+  * _Emit XML:_harvest as XML
+  * _Emit JSON:_harvest as JSON
+
 ### Geoportal Server 2.x
   * _Title:_
   * _URL:_ Example: http://gpt1.esri.com:8080/geoportal
