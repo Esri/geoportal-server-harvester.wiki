@@ -33,8 +33,8 @@ In Progress
 ### DCAT
   * _Title:_
   * _URL:_ Example: https://data.energystar.gov/data.json
-  * _Emit XML:_harvest as XML
-  * _Emit JSON:_harvest as JSON
+  * _Emit XML:_ harvest as XML
+  * _Emit JSON:_ harvest as JSON
 
 ### Geoportal Server 2.x
   * _Title:_
