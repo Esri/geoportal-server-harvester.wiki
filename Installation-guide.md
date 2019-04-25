@@ -38,7 +38,7 @@ Starting from 2.6.1, you can configure various authentication options such as si
 ### Configure harvester to work in a disconnected environment
 * Setup a local instance of ArcGIS JavaScript API
   * Please visit https://developers.arcgis.com/javascript/3/jshelp/intro_accessapi.html for more information about the API, and download and installation instructions.
-* Setup a local instance of ArcGIS geometry service
+* Setup a local instance of ArcGIS geometry service that is shared with everyone
 * Update ..\harvester\WEB-INF\classes\config\hrv.properties
   * Replace url for geometry service
 ```
