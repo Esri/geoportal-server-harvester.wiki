@@ -3,7 +3,7 @@ Welcome to the geoportal-server-harvester wiki!
 Geoportal server harvester let you harvest metadata from many different sources into  Geoportal Server 2.x, local folder or Portal for ArcGIS/ArcGIS Online.
 
 ### Releases and Downloads
-  * 2.6.0 - Released May 7, 2018, click [here](https://github.com/Esri/geoportal-server-harvester/releases) for release notes and downloads.  
+  * 2.6.4 - Released July 8, 2020, click [here](https://github.com/Esri/geoportal-server-harvester/releases) for release notes and downloads.  
 
 ### Features  
   * What features are supported by Geoportal Server Harvester - [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
