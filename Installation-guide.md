@@ -67,7 +67,7 @@ after:
 ```
 ## Option 2 - As stand alone application
 ### Prerequisites
-  * JRE or JDK 8.x
+  * AdoptOpenJDK 11
   
 ### Installation steps
   * Copy harvest.jar to a destination folder
