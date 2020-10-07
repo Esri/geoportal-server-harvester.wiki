@@ -53,7 +53,7 @@ In Progress
   * _Primary key column:_ Primary key of the table
   * _Title column:_ Column that contains title information for the record
   * _Description column:_ Column that contains a description for the record
-  * _Column names mapping:_ it is a mapping tells which field to use to harvest as xml, example: "documentation: _xml" indicates the documentation field would be harvested as xml, "item_category: _s" indicates item_category will be harvested as  a  string field.  If your table has coordinates it is possible to harvest these coordinates so that they can be used in spatial search, for points, the format is [longitude,latitude]: envelope_cen_pt, for envelope, the format is [sw_x,sw_y,ne_x,ne_y]:envelope_geo, the fields inside the bracket represents the  original field name in the table.
+  * _Column names mapping:_ it is a mapping tells which field to use to harvest, for example: "documentation: _xml" indicates the documentation field would be harvested as xml, "item_category: _s" indicates item_category will be harvested as a string field.  If your table has coordinates it is possible to harvest these coordinates so that they can be used in spatial search, for points, the format is "[longitude,latitude]: envelope_cen_pt", for envelope, the format is "[sw_x,sw_y,ne_x,ne_y]:envelope_geo", the fields inside the bracket represents the original field name in the table.
 
   * **Note:** 
     * This broker can be used to harvest information from database tables, it can also be used to harvest metadata from an enterprise geodatabase for tables and feature classes.
