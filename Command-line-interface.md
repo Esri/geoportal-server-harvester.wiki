@@ -78,22 +78,22 @@ where:
   * With the -t option,  user should supply command line with the task definition rather than path to that task definition file, so:
 
    ```
-   java ñjar harvest.jar ñt ì<task definition>î
+   java ‚Äìjar harvest.jar ‚Äìt ‚Äú<task definition>‚Äù
    ```
 
-  * Please note that there is a double quote with the actual task definition in it, there will be a difference between Linux/Unix and Windows on how the command will look like, letís say for simplicity, the task looks like this (JSON)
+  * Please note that there is a double quote with the actual task definition in it, there will be a difference between Linux/Unix and Windows on how the command will look like, let‚Äôs say for simplicity, the task looks like this (JSON)
 
    ```
-   {ìsourceî: {}, ìdestinationsî: []}
+   {‚Äúsource‚Äù: {}, ‚Äúdestinations‚Äù: []}
    ```
 
     On Linux (Unix) platform the content of the task can be provided in a single quote, the command will be look like:
    ```
-   java ñjar harvest.jar ñt ë{ìsourceî: {}, ìdestinationsî: []}í
+   java ‚Äìjar harvest.jar ‚Äìt ‚Äò{‚Äúsource‚Äù: {}, ‚Äúdestinations‚Äù: []}‚Äô
    ```
     On Windows platform, the double quotes will have to be escaped, the command will be look like:
    ``` 
-   java ñjar harvest.jar ñt ì{ììsourceîî: {}, ììdestinationsîî: []}î
+   java ‚Äìjar harvest.jar ‚Äìt ‚Äú{‚Äú‚Äúsource‚Äù‚Äù: {}, ‚Äú‚Äúdestinations‚Äù‚Äù: []}‚Äù
    ```
    
 ### Type of the adaptors and their parameters:  
@@ -105,7 +105,7 @@ WAF - web accessible folder,
 	"waf-pattern" - pattern to filter harvested files (GLOB pattern syntax); default: **.xml  
 	"cred-username" - user name (optional)  
 	"cred-password" - user password (optional)  
-CSW - Catalog Servoce for the Web  
+CSW - Catalog Service for the Web  
 	"csw-host-url" - CSW service URL  
 	"csw-profile-id" - CSW profile id  
 	"cred-username" - user name (optional)  
@@ -113,16 +113,16 @@ CSW - Catalog Servoce for the Web
 UNC - Uniform Naming Convention folder  
 	"unc-root-folder" - root folder (must be accessible by the harvester)  
 	"unc-pattern" - pattern to filter harvested files (GLOB pattern syntax); default: **.xml  
-GPTSRC - Geoportal server 2.0  
-	"gpt-host-url" - Geoportal server URL  
-	"gpt-index" - name of the indes to harvest (optional)  
+GPTSRC - Geoportal Server 2.0  
+	"gpt-host-url" - Geoportal Server URL  
+	"gpt-index" - name of the index to harvest (optional)  
 	"cred-username" - user name  
 	"cred-password" - user password  
-AGS - ArcGIS server servoces  
-	"ags-host-url" - arcgis server host url (before rest/services)  
+AGS - ArcGIS server services  
+	"ags-host-url" - ArcGIS Server host URL (before rest/services)  
 	"ags-enable-layers" - true to harvest layers from map service (default: false)  
-AGP-IN - ArcGIS Portal (or arcgis online)  
-	"agp-host-url" - ArcGIS portal host url (before sharing)  
+AGP-IN - ArcGIS Portal (or ArcGIS Online)  
+	"agp-host-url" - ArcGIS Portal host URL (before sharing)  
 	"agp-folder-id" -  folder id or folder name (optional)  
 	"cred-username" - user name  
 	"cred-password" - user password  
@@ -136,14 +136,14 @@ FOLDER - local folder
 	"folder-root-folder" - root folder  
 	"folder-cleanup" - cleanup data  
 GPT - Geoportal server 2.0  
-	"gpt-host-url" - Geoportal server URL  
-	"gpt-index" - name of the indes to harvest (optional)  
-	"gpt-force-add" - force adding records instead checkig if exists  
+	"gpt-host-url" - Geoportal Server URL  
+	"gpt-index" - name of the index to harvest (optional)  
+	"gpt-force-add" - force adding records instead checking if they exist 
 	"gpt-cleanup" - cleanup data  
 	"cred-username" - user name  
 	"cred-password" - user password  
-AGP-OUT - ArcGIS Portal (or arcgis online)  
-	"agp-host-url" - ArcGIS portal host url (before sharing)  
+AGP-OUT - ArcGIS Portal (or ArcGIS Online)  
+	"agp-host-url" - ArcGIS portal host URL (before sharing)  
 	"agp-folder-id" -  folder id or folder name (optional)  
 	"agp-folder-cleanup" - cleanup data  
 	"cred-username" - user name  
