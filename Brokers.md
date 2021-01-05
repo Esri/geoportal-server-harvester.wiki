@@ -89,6 +89,11 @@ In Progress
   * **Note:**
      * If you use Sink folder as input broker, the task will keep running until you cancel it, the logic is that if a user has a scheduled script/task that updates the Sink folder periodically, those updates will automatically be harvested by the running harvester task.
     
+### THREDDS
+  * This is for harvesting THREDDS catalogs
+  * _Title:_
+  * _URL:_ Example: https://rda.ucar.edu/thredds/catalog/catalog.xml
+
 ### UNC Path
   * _Title:_
   * _Root Folder:_ Example: \\\servername\metadatat\iso19115
