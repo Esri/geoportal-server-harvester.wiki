@@ -1,8 +1,9 @@
 ## Option 1 - As Web application
 
 ### Installation prerequisites
-  * A Java Application Server such as Tomcat 8.x installed if you want to use Harvester as a web application
-  * A Geoportal 2.5.x instance if you plan to harvest to Geoportal 2.x
+  * A Java Application Server such as Tomcat 9.x installed if you want to use Harvester as a web application
+  * A Geoportal 2.6.x instance if you plan to harvest to Geoportal 2.x
+  * Harvester was tested with AdoptOpenJDK 11, Tomcat 9.0.29 and ElasticSearch 7.5.0 even though it might work with other similar versions.
   
 ### Installation steps
   * Deploy harvester.war to Tomcat (e.g. drop harvester.war into Tomcat webapps folder)
@@ -12,7 +13,7 @@
 
 ### Custom configuration - security
 Starting from 2.6.1, you can configure various authentication options such as simple, LDAP in Harvester. To turn on security
- * In harvester\WEB-INF\web.xml:20 ñ uncomment springSecurityFilterChain filter
+ * In harvester\WEB-INF\web.xml:20 ‚Äì uncomment springSecurityFilterChain filter
  ```
    <filter>
     <filter-name>springSecurityFilterChain</filter-name>
@@ -26,7 +27,7 @@ Starting from 2.6.1, you can configure various authentication options such as si
     <dispatcher>REQUEST</dispatcher>
   </filter-mapping>
  ```
- * In harvester\hrv\ui\main\templates\Header.html, change ìdisplayî style from "none" to "block"
+ * In harvester\hrv\ui\main\templates\Header.html, change ‚Äúdisplay‚Äù style from "none" to "block"
  * Decide upon minimum permission required to access application (default: PUBLISHER), and update value in harvester\WEB-INF\classes\config\app-security.xml accordingly.
  ```
     <security:intercept-url pattern="/login.html" access="permitAll" />
@@ -38,7 +39,7 @@ Starting from 2.6.1, you can configure various authentication options such as si
 ### Configure harvester to work in a disconnected environment
 * Setup a local instance of ArcGIS JavaScript API
   * Please visit https://developers.arcgis.com/javascript/3/jshelp/intro_accessapi.html for more information about the API, and download and installation instructions.
-* Setup a local instance of ArcGIS geometry service
+* Setup a local instance of ArcGIS geometry service that is shared with everyone
 * Update ..\harvester\WEB-INF\classes\config\hrv.properties
   * Replace url for geometry service
 ```
@@ -61,12 +62,12 @@ after:
     ...
     <script src="//servername/arcgis_js_api/library/3.22/3.22/"></script>
     ...    
-    <body class="calcite claro soria">    
+    <body class="claro">    
     
 ```
 ## Option 2 - As stand alone application
 ### Prerequisites
-  * JRE or JDK 8.x
+  * AdoptOpenJDK 11
   
 ### Installation steps
   * Copy harvest.jar to a destination folder

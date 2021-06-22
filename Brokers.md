@@ -28,6 +28,12 @@ This page contains description for input brokers and output brokers.
   * _Object Id:_ The default is harvest_object_id
   * _API Key:_
 
+### DCAT
+  * _Title:_
+  * _URL:_ Example: https://data.energystar.gov/data.json
+  * _Emit XML:_ harvest as XML
+  * _Emit JSON:_ harvest as JSON
+
 ### Geoportal Server 2.x
   * _Title:_
   * _URL:_ Example: http://gpt1.esri.com:8080/geoportal
@@ -45,12 +51,14 @@ This page contains description for input brokers and output brokers.
   * _Primary key column:_ Primary key of the table
   * _Title column:_ Column that contains title information for the record
   * _Description column:_ Column that contains a description for the record
-  * _Column names mapping:_ it is a mapping tells which field to use to harvest as xml, example: "documentation: _xml" indicates the documentation field would be harvested as xml.
+  * _Column names mapping:_ it is a mapping tells which field to use to harvest, for example: "documentation: _xml" indicates the documentation field would be harvested as xml, "item_category: _s" indicates item_category will be harvested as a string field.  If your table has coordinates it is possible to harvest these coordinates so that they can be used in spatial search, for points, the format is "[longitude,latitude]: envelope_cen_pt", for envelope, the format is "[sw_x,sw_y,ne_x,ne_y]:envelope_geo", the fields inside the bracket represents the original field name in the table.
 
   * **Note:** 
     * This broker can be used to harvest information from database tables, it can also be used to harvest metadata from an enterprise geodatabase for tables and feature classes.
     * To harvest metadata from geodatabase, the table needs to be gdb_items in the geodatabase, example:  sde.gdb_items or select uuid,name, physicalname, documentation from sde.gdb_items, and for Column names mapping, use value: "documentation: _xml".
     * jdbc driver for the related database has to there (e.g. in C:\Program Files\Apache Software Foundation\Tomcat 8.5\lib).
+    * This broker use SQL select statements entered by the user to retrieve information from database, use this feature with caution. If security is a top concern, you can disable this feature by commenting out the following in \harvester\WEB-INF\classes\config\hrv-beans.xml.
+`<bean class="com.esri.geoportal.harvester.jdbc.JdbcConnector"><constructor-arg value="${jdbc.script.enabled}"/></bean>`
       
 ### Migration Tool
   * Title: frommygeoportal1
@@ -86,6 +94,11 @@ STAC represent SpatioTemporal Asset Catalogs, see https://stacspec.org/ for deta
 
   
     
+### THREDDS
+  * This is for harvesting THREDDS catalogs
+  * _Title:_
+  * _URL:_ Example: https://rda.ucar.edu/thredds/catalog/catalog.xml
+
 ### UNC Path
   * _Title:_
   * _Root Folder:_ Example: \\\servername\metadatat\iso19115
