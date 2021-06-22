@@ -1,7 +1,5 @@
 This page contains description for input brokers and output brokers.
 
-In Progress
-
 ## Input brokers
 
 ### ArcGIS Server Services
@@ -80,6 +78,13 @@ In Progress
   * _Drop Folder:_ It is the folder where the metadata is at, example: C:\sink. A good use of sink folder is to batch export all metadata in a geodatabase to the sink folder, then harvest/sync the metadata from the sink folder to geoportal using harvester.
   * **Note:**
      * If you use Sink folder as input broker, the task will keep running until you cancel it, the logic is that if a user has a scheduled script/task that updates the Sink folder periodically, those updates will automatically be harvested by the running harvester task.
+
+### STAC
+STAC represent SpatioTemporal Asset Catalogs, see https://stacspec.org/ for details.
+  * _Title:_
+  * _URL:_ Example: https://landsat-stac.s3.amazonaws.com/landsat-8-l1/catalog.json
+
+  
     
 ### UNC Path
   * _Title:_
