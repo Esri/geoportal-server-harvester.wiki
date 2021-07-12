@@ -17,24 +17,24 @@ The "Task" page defines and manages all the harvesting tasks.
 ## For individual tasks
 Following are the actions that can be performed on individual harvesting tasks:
     
-### run
+### Run
   * Click the "run" link for an individual task on the "Tasks" page to run the task immediately, you can check the progress and status of the job by clicking on the "Home" page, you can also cancel a task by clicking on "cancel" link for the task.
   
-### schedule
+### Schedule
   * Click the "schedule" link for an individual task on the "Tasks" page to schedule the task to run at a future date/time.
   * There are two options: 
     * Harvest at: to harvest at a particular time, if you would like the task to start at an exact time each day, choose this option. 
     * Harvest periodically: to harvest at certain frequency, the task will restart at the interval specified (counted from previous task completion time). 
   * Click "Submit" button to schedule the task. After the task has been scheduled, it will appear in the "Scheduled processes" section on the "Home" page.
   
-### export
+### Export
   * From the tasks page, click on the "export" link for an individual task to export the task.
   * The task will be exported to a json file, the file can be imported later to the same or a different harvester instance (e.g. give to someone else to perform the harvesting task), thus avoiding the need to define the harvest task again.
   
-### remove
+### Delete
   * Click the "remove" link for an individual task on the "Tasks" page to remove the task from the tasks list.
   
-### history
+### History
   * Click the "history" link for an individual task on the "Tasks" page to view the harvesting history for the task. 
     * Start Time: the time harvesting started. 
     * End Time: the time harvesting ended. 
@@ -43,3 +43,5 @@ Following are the actions that can be performed on individual harvesting tasks:
     * Updated: show the number of records were updated if the records have been harvested before. 
     * Failed: show the number of records failed to harvest.  
   
+### Rename
+  * Click the "Rename" to rename a task.
