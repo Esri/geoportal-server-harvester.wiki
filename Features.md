@@ -15,8 +15,9 @@ Following is a list of features for the Geoportal Server harvester:
   * DATA.GOV
   * WAF (Web Accessible Folder)
   * Metadata files in a local folder (it can also extract property of files for many file types such as pdfs, doc, xls, zip... and harvest as metadata)
-  * STAC
+  * STAC (SpatioTemporal Asset Catalogs)
   * THREDDS
+  * DCAT
 
                 
 **2. Support harvesting to multiple destination repository types:**
