@@ -4,7 +4,7 @@
   * A Java Application Server such as Tomcat 9.x installed if you want to use Harvester as a web application
   * A Geoportal 2.6.x instance if you plan to harvest to Geoportal 2.x
   * Harvester 2.6.4 was tested with AdoptOpenJDK 11, Tomcat 9.0.29 and ElasticSearch 7.5.0, it should work with other similar versions.
-  * Harvester 2.6.5 was tested with AdoptOpenJDK 11, Tomcat 9.0.29 and ElasticSearch 7.9.3, it should work with other similar versions.
+  * Harvester 2.6.5 was tested with AdoptOpenJDK 11, Tomcat 9.0.29 and ElasticSearch 7.9.3, it should work with other similar versions as well.
   
 ### Installation steps
   * Deploy harvester.war to Tomcat (e.g. drop harvester.war into Tomcat webapps folder)
