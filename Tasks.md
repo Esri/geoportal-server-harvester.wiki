@@ -35,22 +35,13 @@ Following are the actions that can be performed on individual harvesting tasks:
     * Updated - number of entries that already existed in the target that were updated
     * Failed (in/out) - number of metadata documents that could not be retrieved from the source and the number of documents that failed to publish to the target. If this is not 0/0, you may click the numbers and see a list of source documents that failed to publish to the target. Clicking the question mark (also present if there are failures), shows some details of the reason the publishing failed.
   * What is currently not presented in the history table is the number of documents skipped and the reason why. Documents may be skipped for reasons that are specific to the target. For example, the Geoportal Catalog application requires a title to be present in the metadata, while ArcGIS Online/Portal require a resource URL of one of the defined types supported in that target.
-  
+ 
 ### Export
   * From the tasks page, click on the "export" link for an individual task to export the task.
   * The task will be exported to a json file, the file can be imported later to the same or a different harvester instance (e.g. give to someone else to perform the harvesting task), thus avoiding the need to define the harvest task again.
   
 ### Delete
   * Click the "remove" link for an individual task on the "Tasks" page to remove the task from the tasks list.
-  
-### History
-  * Click the "history" link for an individual task on the "Tasks" page to view the harvesting history for the task. 
-    * Start Time: the time harvesting started. 
-    * End Time: the time harvesting ended. 
-    * Acquired: show the number of records acquired from the source. 
-    * Created: show the number of new records created in the destination. 
-    * Updated: show the number of records were updated if the records have been harvested before. 
-    * Failed: show the number of records failed to harvest.  
   
 ### Rename
   * Click the "Rename" to rename a task.
