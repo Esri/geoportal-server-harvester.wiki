@@ -59,6 +59,7 @@ This page contains description for input brokers and output brokers.
     * jdbc driver for the related database has to there (e.g. in C:\Program Files\Apache Software Foundation\Tomcat 8.5\lib).
     * This broker use SQL select statements entered by the user to retrieve information from database, use this feature with caution. If security is a top concern, you can disable this feature by commenting out the following in \harvester\WEB-INF\classes\config\hrv-beans.xml.
 `<bean class="com.esri.geoportal.harvester.jdbc.JdbcConnector"><constructor-arg value="${jdbc.script.enabled}"/></bean>`
+    * This broker does not do incremental retrieval from a JDBC source. It cannot, since there is no guarantee the SQL query includes a date field. To retrieve only recently updated records, define a view in the database that shows those recently updated records and register the view in the harvester input broker. Be careful as the harvester will treat this as the complete set of records in the source. If you check the 'perform cleanup' option in an output broker, you will only see the records visible in the view after harvest task completes.
       
 ### Migration Tool
   * Title: frommygeoportal1
