@@ -28,6 +28,6 @@ Learn how to:
 ### Development Topics
   * How to Setup Harvester in an IDE - [Setup Harvester in an IDE](https://github.com/Esri/geoportal-server-harvester/wiki/Setup-Harvester-in-an-IDE)
 
-##Releases and Downloads
+## Releases and Downloads
 [Click here](https://github.com/Esri/geoportal-server-harvester/releases) for prior releases.
   * 2.6.5 - Released July 13, 2021
