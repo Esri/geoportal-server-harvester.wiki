@@ -1,24 +1,29 @@
-Welcome to the geoportal-server-harvester wiki!
+# Esri Geoportal Server Harvester | Wiki Documentation
 
-Geoportal server harvester let you harvest metadata from many different sources into  Geoportal Server 2.x, local folder or Portal for ArcGIS/ArcGIS Online.
+Esri Geoportal Server v2 consists of two separate modules -- **Catalog** and **Harvester**. Separate modules are helpful when users need harvesting capabilities without a catalog.
+
+This Wiki documents how to install, configure, and use **Esri Geoportal Server Harvester**, while its sibling **[Esri Geoportal Server Catalog](https://github.com/Esri/geoportal-server-catalog/wiki)** is managed in a separate repository. 
+
+Geoportal Server Harvester helps you harvest metadata from many sources into a local folder, [Esri Geoportal Server Catalog](https://github.com/Esri/geoportal-server-catalog/wiki), ArcGIS Enterprise, or ArcGIS Online.
 
 ### Releases and Downloads
-  * 2.6.5 - Released July 13, 2021, click [here](https://github.com/Esri/geoportal-server-harvester/releases) for release notes and downloads.  
+  * 2.6.5 - Released July 13, 2021, click [here](https://github.com/Esri/geoportal-server-harvester/releases) for release notes and downloads
 
 ### Features  
-  * What features are supported by Geoportal Server Harvester - [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
+  * Explore the Geoportal Server Harvester features - [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
 
 ### Installation
-  * How to install Geoportal Server Harvester - [Installation guide](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
+  * Install Geoportal Server Harvester - [Installation guide](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
 
 ### Usage
-  * How to use Geoportal Server Harvester - [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
-  * How to define input and output brokers - [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers)
-  * How to define and manage harvesting tasks - [Tasks](https://github.com/Esri/geoportal-server-harvester/wiki/Tasks)
-  * How to migrate metadata from Geoportal Server 1.2.x - [Migration tool](https://github.com/Esri/geoportal-server-harvester/wiki/Migration-tool)
+Learn how to:
+  * Use Geoportal Server Harvester - [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
+  * Define input and output brokers - [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers)
+  * Define and manage harvesting tasks - [Tasks](https://github.com/Esri/geoportal-server-harvester/wiki/Tasks)
+  * Migrate metadata from Esri Geoportal Server 1.2.x - [Migration tool](https://github.com/Esri/geoportal-server-harvester/wiki/Migration-tool)
   
 ### Command Line Interface
-  * How to run Geoportal Server Harvester from command line - [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
+  * Run Geoportal Server Harvester from the command line - [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
   
 ### Development Topics
   * How to Setup Harvester in an IDE - [Setup Harvester in an IDE](https://github.com/Esri/geoportal-server-harvester/wiki/Setup-Harvester-in-an-IDE)  
