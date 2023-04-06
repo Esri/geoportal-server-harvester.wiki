@@ -6,16 +6,16 @@ This Wiki documents how to install, configure, and use **Esri Geoportal Server H
 
 Geoportal Server Harvester helps you harvest metadata from many sources into a local folder, [Esri Geoportal Server Catalog](https://github.com/Esri/geoportal-server-catalog/wiki), ArcGIS Enterprise, or ArcGIS Online.
 
-### Releases and Downloads
-  * 2.6.5 - Released July 13, 2021, click [here](https://github.com/Esri/geoportal-server-harvester/releases) for release notes and downloads
+## Latest Release
+  * Click [here](https://github.com/Esri/geoportal-server-harvester/releases) for release notes and downloads
 
-### Features  
+## Features  
   * Explore the Geoportal Server Harvester features - [Features](https://github.com/Esri/geoportal-server-harvester/wiki/Features)
 
-### Installation
+## Installation
   * Install Geoportal Server Harvester - [Installation guide](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
 
-### Usage
+## Using Geoportal Server Harvester
 Learn how to:
   * Use Geoportal Server Harvester - [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
   * Define input and output brokers - [Brokers](https://github.com/Esri/geoportal-server-harvester/wiki/Brokers)
@@ -26,4 +26,8 @@ Learn how to:
   * Run Geoportal Server Harvester from the command line - [Command Line Interface](https://github.com/Esri/geoportal-server-harvester/wiki/Command-line-interface)
   
 ### Development Topics
-  * How to Setup Harvester in an IDE - [Setup Harvester in an IDE](https://github.com/Esri/geoportal-server-harvester/wiki/Setup-Harvester-in-an-IDE)  
+  * How to Setup Harvester in an IDE - [Setup Harvester in an IDE](https://github.com/Esri/geoportal-server-harvester/wiki/Setup-Harvester-in-an-IDE)
+
+##Releases and Downloads
+[Click here](https://github.com/Esri/geoportal-server-harvester/releases) for prior releases.
+  * 2.6.5 - Released July 13, 2021
