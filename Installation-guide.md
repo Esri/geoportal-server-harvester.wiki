@@ -1,6 +1,11 @@
 ## Option 1 - As Web application
 
 ### Installation prerequisites
+  * For Harvester 2.7.1, we have upgraded the h2 version. To upgrade to the new Harvester and keep your current brokers/tasks:
+    * Export tasks from your existing deployed Harvester
+    * Rename the harvester database (see jdbc.url in hrv.properties file for the location and name)
+    * Deploy Harvester 2.7.1
+    * Start the web application and import the saved brokers/tasks
   * For Harvester 2.7.0, if you install this version on a machine where an earlier version was hosted, you will need to rename the h2 database or put it in a different location. The 2.6.5 h2 database cannot be used with 2.7.0.
   * A Java Application Server such as Tomcat 9.x installed if you want to use Harvester as a web application
   * A Geoportal 2.6.x instance if you plan to harvest to Geoportal 2.x
