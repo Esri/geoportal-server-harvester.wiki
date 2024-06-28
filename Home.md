@@ -27,6 +27,12 @@ Learn how to:
   
 ### Development Topics
   * How to Setup Harvester in an IDE - [Setup Harvester in an IDE](https://github.com/Esri/geoportal-server-harvester/wiki/Setup-Harvester-in-an-IDE)
+  * The harvester stores the broker and task information in a small h2 database. Normally, you do not need to worry about that database, but if you do (out of hobby or necessity), you can start a built-in web front-end to h2 as follows:
+
+```
+java -cp <PATH_TO>\harvester\WEB-INF\lib\h2-2.1.210.jar org.h2.tools.Server
+```
+the `PATH_TO` is the location where your harvester web application is deployed. the `h2-2.1.210.jar` is the name (and version) of the h2 library. Your harvester version may have a h2 jar different from this example.
 
 ## Releases and Downloads
 [Click here](https://github.com/Esri/geoportal-server-harvester/releases) for prior releases.
