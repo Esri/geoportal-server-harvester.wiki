@@ -8,8 +8,11 @@
       https://doc.arcgis.com/en/arcgis-online/manage-data/add-app-url.htm#REG_APP
 
       1. For Redirect URI, add http://servername:8080/harvester/login/oauth2/code/arcgis
-      
-      2. Note the Client ID and Client Secret from Settings tab
+      2. Application Environment - default selection 
+      3. URL - http://servername:8080/harvester
+      4. Leave remaining settings as default.
+      5. Fill title on last page and Save.
+      6. Note the Client ID and Client Secret from Settings tab.
 ``` 
 ``` 
    ArcGIS Online
