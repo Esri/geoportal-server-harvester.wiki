@@ -1,10 +1,27 @@
 ## Configure Harvester to use ArcGIS Portal/ Online Authentication
 
-### 1.  Add Harvester app in ArcGIS Enterprise for oAuth Login
-      https://enterprise.arcgis.com/en/portal/latest/use/add-app-url.htm#REG_APP
+### 1.  Add Harvester app in ArcGIS Enterprise / Online for oAuth Login
+``` 
+   **  ArcGIS Portal**     
+      https://doc.arcgis.com/en/arcgis-online/manage-data/add-app-url.htm#REG_APP
+
       1. For Redirect URI, add http://servername:8080/harvester/login/oauth2/code/arcgis
       
       2. Note the Client ID and Client Secret from Settings tab
+``` 
+``` 
+   **ArcGIS Online**
+   https://doc.arcgis.com/en/arcgis-online/manage-data/add-app-url.htm#REG_APP
+   Follow the steps in section - Add and register an app with embedded OAuth 2.0 credentials
+
+   1. For Redirect URI, add http://servername:8080/harvester/login/oauth2/code/arcgis
+   2. For Referrer URLs, http://servername:8080/harvester
+   3. Application Environment - default selection 
+   4. URL - Leave empty
+   5. Leave remaining settings as default.
+   6. Fill title on last page and Save.
+   7. Note the Client ID and Client Secret from Settings tab.
+``` 
 
 ### 2. Uncomment the following line in hrv-context.xml to use app-security-arcgis.xml for authentication
 ```
@@ -18,20 +35,21 @@ Make sure that only one line (app-security-arcgis.xml) is uncommented.
 This section defines the settings for Client Registration
 ```  
 - Update client-id, client-secret noted from Step 1
-- Update hostname in redirect-uri if it is not localhost
+- Update servername in redirect-uri 
 
 <client-registration registration-id="arcgis"
    client-authentication-method="post"
    client-id=""
    client-secret=""							 
    authorization-grant-type="authorization_code" 
-   redirect-uri="http://localhost:8080/harvester/login/oauth2/code/arcgis"  
+   redirect-uri="http://servername:8080/harvester/login/oauth2/code/arcgis"  
    client-name="ArcGIS"                                                     
    provider-id="arcgis"                                     
 />
 ```    
 #### Provider settings
 ```  
+ArcGIS Portal
 - Replace portal_hostname with ArcGIS Portal hostname
 - Replace portal_webadaptorname with  ArcGIS Portal webadaptor name
 
@@ -42,5 +60,14 @@ This section defines the settings for Client Registration
 	  user-info-user-name-attribute="username"                             
 />
 ```    
+```  
+ArcGIS Online
+  <provider provider-id="arcgis"                               
+        authorization-uri="https://www.arcgis.com/sharing/rest/oauth2/authorize"
+        token-uri="https://www.arcgis.com/sharing/rest/oauth2/token?f=json"
+        user-info-uri="https://www.arcgis.com/sharing/rest/community/users"
+        user-info-user-name-attribute="username"                     
+ />
+```  
                            
 Restart Tomcat
