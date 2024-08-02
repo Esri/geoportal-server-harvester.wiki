@@ -1,8 +1,10 @@
 ## Configure Harvester to use ArcGIS Portal/ Online Authentication
 
 ### 1.  Add Harvester app in ArcGIS Enterprise / Online for oAuth Login
+
 ``` 
-   **  ArcGIS Portal**     
+    ArcGIS Portal
+
       https://doc.arcgis.com/en/arcgis-online/manage-data/add-app-url.htm#REG_APP
 
       1. For Redirect URI, add http://servername:8080/harvester/login/oauth2/code/arcgis
@@ -10,7 +12,8 @@
       2. Note the Client ID and Client Secret from Settings tab
 ``` 
 ``` 
-   **ArcGIS Online**
+   ArcGIS Online
+
    https://doc.arcgis.com/en/arcgis-online/manage-data/add-app-url.htm#REG_APP
    Follow the steps in section - Add and register an app with embedded OAuth 2.0 credentials
 
@@ -50,6 +53,7 @@ This section defines the settings for Client Registration
 #### Provider settings
 ```  
 ArcGIS Portal
+
 - Replace portal_hostname with ArcGIS Portal hostname
 - Replace portal_webadaptorname with  ArcGIS Portal webadaptor name
 
@@ -62,6 +66,7 @@ ArcGIS Portal
 ```    
 ```  
 ArcGIS Online
+
   <provider provider-id="arcgis"                               
         authorization-uri="https://www.arcgis.com/sharing/rest/oauth2/authorize"
         token-uri="https://www.arcgis.com/sharing/rest/oauth2/token?f=json"
