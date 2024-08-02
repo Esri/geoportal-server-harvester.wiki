@@ -6,6 +6,7 @@
     ArcGIS Portal
 
       https://doc.arcgis.com/en/arcgis-online/manage-data/add-app-url.htm#REG_APP
+      Follow the steps in section - Add and register an app with embedded OAuth 2.0 credentials
 
       1. For Redirect URI, add http://servername:8080/harvester/login/oauth2/code/arcgis
       2. Application Environment - default selection 
