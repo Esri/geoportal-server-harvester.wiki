@@ -78,5 +78,19 @@ ArcGIS Online
         user-info-user-name-attribute="username"                     
  />
 ```  
-                           
+### 4. Enable security in web.xml
+```
+<!-- Uncomment to secure application -->   
+  <filter>
+    <filter-name>springSecurityFilterChain</filter-name>
+    <filter-class>org.springframework.web.filter.DelegatingFilterProxy</filter-class>
+    <async-supported>true</async-supported>
+  </filter>
+  <filter-mapping>
+    <filter-name>springSecurityFilterChain</filter-name>
+    <url-pattern>/*</url-pattern>
+    <dispatcher>ERROR</dispatcher>
+    <dispatcher>REQUEST</dispatcher>
+  </filter-mapping>
+```                           
 Restart Tomcat
