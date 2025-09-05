@@ -6,8 +6,25 @@ This page describes how to configure Geoportal Server to use LDAP for authentica
 ```
 <!-- <beans:import resource="authentication-ldap.xml"/> -->
 ```
-    
-### 2. Update authentication-ldap.xml with parameters for the LDAP server
+### 2. Uncomment the following line in hrv-context.xml to use app-security.xml for authentication   
+ <import resource="app-security.xml" /> -->
+!--   <import resource="app-security-arcgis.xml" /> -->
+Make sure that only one line (app-security.xml) is uncommented. 
+
+### 3. Enable security in web.xml
+<!-- Uncomment to secure application -->   
+  <filter>
+    <filter-name>springSecurityFilterChain</filter-name>
+    <filter-class>org.springframework.web.filter.DelegatingFilterProxy</filter-class>
+    <async-supported>true</async-supported>
+  </filter>
+  <filter-mapping>
+    <filter-name>springSecurityFilterChain</filter-name>
+    <url-pattern>/*</url-pattern>
+    <dispatcher>ERROR</dispatcher>
+    <dispatcher>REQUEST</dispatcher>
+  </filter-mapping>
+### 4. Update authentication-ldap.xml with parameters for the LDAP server
 
 #### LDAP server settings
 This section defines the ldap server connection parameters  
