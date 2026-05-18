@@ -1,6 +1,4 @@
-## Configure Geoportal Server to use simple authentication
-
-Simple authentication is the default setting used by Geoportal.
+## Configure Geoportal Harevster  to use simple authentication
 
 ### 1. Uncomment the following line in app-security.xml to use file authentication-simple.xml for authentication
 ```
