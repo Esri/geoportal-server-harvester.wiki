@@ -27,7 +27,7 @@ In Progress
   * Add Apache Tomcat to the list of servers to be used if not already having one
     * Go to Menu "Tools" > Servers > "Add Server..."
     * Select "Apache Tomcat or TomEE"
-    * Choose the Tomcat Server instance location (e.g. C:\Program Files\Apache Software Foundation\Tomcat 8.5), enter username and password 
+    * Choose the Tomcat Server instance location (e.g. C:\Program Files\Apache Software Foundation\Tomcat 11), enter username and password 
     * Click on "Finish" to add the server    
   * To update/debug a particular module 
     * Open "Modules" > Select a module (e.g. "Esri :: Geoportal Server :: Harvester :: Application :: War")
