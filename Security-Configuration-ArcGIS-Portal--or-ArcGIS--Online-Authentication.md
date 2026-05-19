@@ -30,67 +30,34 @@
    7. Note the Client ID and Client Secret from Settings tab.
 ``` 
 
-### 2. Uncomment the following line in hrv-context.xml to use app-security-arcgis.xml for authentication
-```
-  <!-- <import resource="app-security.xml" /> -->
-   <import resource="app-security-arcgis.xml" />
-Make sure that only one line (app-security-arcgis.xml) is uncommented. 
-```         
-### 3. Update app-security-arcgis.xml 
+### 2. Update hrv.properties
 
-#### Client Registration settings
-This section defines the settings for Client Registration
-```  
-- Update client-id, client-secret noted from Step 1
-- Update servername in redirect-uri 
-
-<client-registration registration-id="arcgis"
-   client-authentication-method="post"
-   client-id=""
-   client-secret=""							 
-   authorization-grant-type="authorization_code" 
-   redirect-uri="http://servername:8080/harvester/login/oauth2/code/arcgis"  
-   client-name="ArcGIS"                                                     
-   provider-id="arcgis"                                     
-/>
 ```    
-#### Provider settings
+  security.arcgis.clientId=${HRV_ARCGIS_CLIENTID:}
+  security.arcgis.clientSecret=${HRV_ARCGIS_CLIENTSECRET:}
+  security.arcgis.authorizationURI=${HRV_ARCGIS_AUTHORIZATIONURI:}
+  security.arcgis.tokenURI=${HRV_ARCGIS_TOKENURI:}
+  security.arcgis.userInfoURI=${HRV_ARCGIS_USERINFOURI:}
+  security.arcgis.userNameAttr=${HRV_ARCGIS_USERINAMEATTR:username}
 ```  
-ArcGIS Portal
+Parameter Name | Description
+-------------- | ------------
+security.arcgis.clientId  |Client ID noted above
+security.arcgis.clientSecret | Client secret noted above
+security.arcgis.authorizationURI | Authorization URI for ArcGIS Portal/ Online, for ArcGIS Portal, it is https://servername/arcgis/sharing/rest/oauth2/authorize, for ArcGIS Online, it is https://www.arcgis.com/sharing/rest/oauth2/authorize
+security.arcgis.tokenURI | Token URI for ArcGIS Portal/ Online, for ArcGIS Portal, it is https://servername/arcgis/sharing/rest/oauth2/token?f=json, for ArcGIS Online, it is https://www.arcgis.com/sharing/rest/oauth2/token?f=json
+security.arcgis.userInfoURI | User info URI for ArcGIS Portal/ Online, for ArcGIS Portal, it is https://servername/arcgis/sharing/rest/community/users, for ArcGIS Online, it is https://www.arcgis.com/sharing/rest/community/users
+security.arcgis.userNameAttr | The attribute in user info response to use as user name in Geoportal, default is "username", for ArcGIS Portal, it is "username", for ArcGIS Online, it is "preferredUsername"
 
-- Replace portal_hostname with ArcGIS Portal hostname
-- Replace portal_webadaptorname with  ArcGIS Portal webadaptor name
-
-<provider provider-id="arcgis"                               
-	  authorization-uri="https://portal_hostname/portal_webadaptorname/sharing/rest/oauth2/authorize"
-	  token-uri="https://portal_hostname/portal_webadaptorname/sharing/rest/oauth2/token?f=json"
-	  user-info-uri="https://portal_hostname/portal_webadaptorname/sharing/rest/community/users"
-	  user-info-user-name-attribute="username"                             
-/>
-```    
-```  
-ArcGIS Online
-
-  <provider provider-id="arcgis"                               
-        authorization-uri="https://www.arcgis.com/sharing/rest/oauth2/authorize"
-        token-uri="https://www.arcgis.com/sharing/rest/oauth2/token?f=json"
-        user-info-uri="https://www.arcgis.com/sharing/rest/community/users"
-        user-info-user-name-attribute="username"                     
- />
-```  
-### 4. Enable security in web.xml
+### Update config.js to enable ArcGIS Portal/ Online authentication
 ```
-<!-- Uncomment to secure application -->   
-  <filter>
-    <filter-name>springSecurityFilterChain</filter-name>
-    <filter-class>org.springframework.web.filter.DelegatingFilterProxy</filter-class>
-    <async-supported>true</async-supported>
-  </filter>
-  <filter-mapping>
-    <filter-name>springSecurityFilterChain</filter-name>
-    <url-pattern>/*</url-pattern>
-    <dispatcher>ERROR</dispatcher>
-    <dispatcher>REQUEST</dispatcher>
-  </filter-mapping>
-```                           
-Restart Tomcat
+Update harvester\hrv\config.js
+  // Set to true to enable ArcGIS Portal/ Online authentication
+  app: {
+      secure: true, 
+      arcGISAuthEnabled: true,
+      localAccountAuthEnabled: false // set to false to disable local account authentication, optional to enable both local and ArcGIS Portal/ Online authentication
+    }
+```
+                         
+**Restart Tomcat.**

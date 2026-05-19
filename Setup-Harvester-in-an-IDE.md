@@ -5,9 +5,9 @@ In Progress
 ## For NetBeans
 
 ### Prerequisites
-  * JRE or JDK 8.x
+  * JRE or JDK 21.x plus
   * NetBeans
-  * A Java Application Server such as Tomcat 8.x
+  * A Java Application Server such as Tomcat 11.x
   
 ### Setup steps
 

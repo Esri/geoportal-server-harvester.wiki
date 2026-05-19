@@ -6,7 +6,7 @@ Following is a list of features for the Geoportal Server harvester:
   * ArcGIS Server services
   * Portal for ArcGIS/ArcGIS Online
   * Geoportal Server 1.x (Migration tool)  
-  * Geoportal Server 2.x
+  * Geoportal Server 3.x
   * Content from database tables
   * Metadata for feature classes and tables in an enterprise geodatabase  
   * OAI-PMH  
@@ -21,7 +21,7 @@ Following is a list of features for the Geoportal Server harvester:
 
                 
 **2. Support harvesting to multiple destination repository types:**
-  * Geoportal Server 2.x
+  * Geoportal Server 3.x
   * Local folder
   * Portal for ArcGIS/ArcGIS Online
 
