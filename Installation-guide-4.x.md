@@ -74,7 +74,7 @@ Default authentication will be Sign with Application Account (Simple Authenticat
 
  * To configure Harvester to use simple authentication, see [Security configuration simple](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-Simple-4.x)
  * To configure Harvester to use LDAP authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-LDAP-4.x) 
- * To configure Harvester to use ArcGIS authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-harvester/wiki/Security-Configuration-ArcGIS-Portal--or-ArcGIS--Online-Authentication-4.x) 
+ * To configure Harvester to use ArcGIS authentication, see [Security configuration ArcGIS](https://github.com/Esri/geoportal-server-harvester/wiki/Security-Configuration-ArcGIS-Portal--or-ArcGIS--Online-Authentication-4.x) 
  
 ### Configure harvester to work in a disconnected environment
 * Setup a local instance of ArcGIS JavaScript API
