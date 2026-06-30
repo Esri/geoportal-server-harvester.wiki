@@ -34,13 +34,47 @@ Starting from 2.6.1, you can configure various authentication options such as si
     <dispatcher>REQUEST</dispatcher>
   </filter-mapping>
  ```
- * In harvester\hrv\config.js, 
-   secure:true
- *  Default authentication will be Sign with Application Account (Simple Authentication). 
-     * To configure Harvester to use simple authentication, see [Security configuration simple 4.x](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-Simple-4.x)
-    * To configure Harvester to use LDAP authentication, see [Security configuration LDAP 4.x](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-LDAP-4.x)
-    * To configure Harvester to use ArcGIS Portal authentication, see [Security configuration ArcGIS 4.x](https://github.com/Esri/geoportal-server-harvester/wiki/Security-Configuration-ArcGIS-Portal--or-ArcGIS--Online-Authentication-4.x)
+## Configure Harvester Authorization Server
 
+This is **mandatory** configuration and it is done in `WEB-INF/classes/config/hrv.properties`. It is recommended to use Environment variables. 
+Replace <server_host> with Harvester hostname. 
+```
+  # Authorization Server issuer URL (can be overridden by env var HRV_ISSUER)
+   security.issuer=${HRV_ISSUER:http://localhost:9000} # For local testing
+    OR
+  security.issuer=${HRV_ISSUER:https://<server_host>}  # For Prod deployment
+
+   #Replace harvester with App context and localhost:8080 with server_hostname
+  security.ui.redirectUri=${HRV_UI_REDIRECTURI:http://localhost:8080/harvester/callback-popup.html}  
+```
+
+## Configure client credentials for Harvester API access.
+```
+# Admin client for API Access   
+ security.api.admin.clientId=${HRV_API_ADMIN_CLIENTID:admin}
+
+# Keep {bcrypt} prefix if you store a BCrypt-hashed secret. For plain text, prefix is {noop}. Override with HRV_API_ADMIN_CLIENTSECRET
+ security.api.admin.clientSecret=${HRV_API_ADMIN_CLIENTSECRET:{noop}test}
+
+# Read-only API client (confidential)
+ security.api.read.clientId=${HRV_API_READ_CLIENTID:user}
+
+# Keep {bcrypt} prefix if you store a BCrypt-hashed secret. For plain text, prefix is {noop}. Override with HRV_API_READ_CLIENTSECRET
+ security.api.read.clientSecret=${HRV_API_READ_CLIENTSECRET:{noop}test}}
+```
+```
+ In harvester\hrv\config.js 
+   secure:true
+```
+Default authentication will be Sign with Application Account (Simple Authentication). 
+
+## Select authentication provider
+
+Harvester supports 3 types of authentication providers: Simple, LDAP, or ArcGIS Enterprise. One provider(Simple/LDAP) or two provider can be used.
+ To configure Harvester to use simple authentication, see [Security configuration simple](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-Simple-4.x)
+ * To configure Harvester to use LDAP authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-LDAP-4.x) 
+ * To configure Harvester to use ArcGIS authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-harvester/wiki/Security-Configuration-ArcGIS-Portal--or-ArcGIS--Online-Authentication-4.x) 
+ 
 ### Configure harvester to work in a disconnected environment
 * Setup a local instance of ArcGIS JavaScript API
   * Please visit https://developers.arcgis.com/javascript/3/jshelp/intro_accessapi.html for more information about the API, and download and installation instructions.
