@@ -70,8 +70,9 @@ Default authentication will be Sign with Application Account (Simple Authenticat
 
 ## Select authentication provider
 
-Harvester supports 3 types of authentication providers: Simple, LDAP, or ArcGIS Enterprise. One provider(Simple/LDAP) or two provider can be used.
- To configure Harvester to use simple authentication, see [Security configuration simple](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-Simple-4.x)
+ Harvester authentication can be configured to use either a single provider—such as Simple or LDAP—or a combination of two providers, for example, Simple/LDAP along with ArcGIS Authentication.
+
+ * To configure Harvester to use simple authentication, see [Security configuration simple](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-Simple-4.x)
  * To configure Harvester to use LDAP authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-harvester/wiki/Security-configuration-LDAP-4.x) 
  * To configure Harvester to use ArcGIS authentication, see [Security configuration LDAP](https://github.com/Esri/geoportal-server-harvester/wiki/Security-Configuration-ArcGIS-Portal--or-ArcGIS--Online-Authentication-4.x) 
  
