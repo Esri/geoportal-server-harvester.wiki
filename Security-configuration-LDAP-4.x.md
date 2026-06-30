@@ -1,5 +1,5 @@
 #### Enable Security
-Make sure that steps from [Security configuration](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide-4.x#custom-configuration---security) are complete
+Make sure that steps from [Security configuration](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide-4.x#custom-configuration---security) are complete.
 
 #### LDAP server settings
 This section defines the ldap server connection parameters  
