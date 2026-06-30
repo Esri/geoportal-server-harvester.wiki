@@ -36,4 +36,4 @@ the `PATH_TO` is the location where your harvester web application is deployed. 
 
 ## Releases and Downloads
 [Click here](https://github.com/Esri/geoportal-server-harvester/releases) for prior releases.
-  * 2.6.5 - Released July 13, 2021
+  * 3.0.0 - Released Sep 25
