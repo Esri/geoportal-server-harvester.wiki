@@ -1,5 +1,8 @@
 ## Configure Geoportal Harevster  to use simple authentication
 
+#### Enable Security
+Make sure that steps from [Security configuration](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide-4.x#custom-configuration---security) are complete.
+
 ### Update authentication-simple.xml with parameters for simple
 
 #### Authentication Manager settings
