@@ -2,9 +2,9 @@
 
 ### Installation prerequisites
   * Install Java    
-    Harvester was tested with JDK 25. There are several providers of JDK, including but not limited to [AdoptOpenJDK](https://adoptium.net/download?link=https%3A%2F%2Fgithub.com%2Fadoptium%2Ftemurin25-binaries%2Freleases%2Fdownload%2Fjdk-25.0.3%252B9%2FOpenJDK25U-jdk_x64_windows_hotspot_25.0.3_9.msi&vendor=Adoptium).
+    * Harvester was tested with JDK 25. There are several providers of JDK, including but not limited to [AdoptOpenJDK](https://adoptium.net/download?link=https%3A%2F%2Fgithub.com%2Fadoptium%2Ftemurin25-binaries%2Freleases%2Fdownload%2Fjdk-25.0.3%252B9%2FOpenJDK25U-jdk_x64_windows_hotspot_25.0.3_9.msi&vendor=Adoptium).
   * Install Tomcat 11.x
-     Harvester was tested with Tomcat 11.0.22. 
+     * Harvester was tested with Tomcat 11.0.22. 
   * For Harvester 2.7.0 onward, we have upgraded the h2 version. To upgrade to the new Harvester and keep your current brokers/tasks:
     * Export tasks from your existing deployed Harvester
     * Rename the harvester database (see jdbc.url in hrv.properties file for the location and name)
