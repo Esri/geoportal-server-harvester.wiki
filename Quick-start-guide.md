@@ -7,8 +7,8 @@ Using harvesting CSW records to a local folder as an example for a quick start g
   * Click on "Brokers" > Input brokers > Add
   * Select a broker type (e.g. Catalog Service For the Web)
   * Enter necessary information, e.g. 
-    * title: csw_gis.ncdc.noaa.gov
-    * url:: https://gis.ncdc.noaa.gov/geoportal/csw
+    * title: RNDT - Repertorio Nazionale dei Dati Territoriali - Servizio di ricerca
+    * url:: [https://geodati.gov.it/geoportal-catalog/csw?request=GetCapabilities&service=CSW&version=2.0.2](https://geodati.gov.it/geoportal-catalog/csw?request=GetCapabilities&service=CSW&version=2.0.2)
   * Submit
 
 **2. Create output broker** 
