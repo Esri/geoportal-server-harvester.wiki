@@ -34,7 +34,7 @@ This page contains description for input brokers and output brokers.
   * _Emit XML:_ harvest as XML
   * _Emit JSON:_ harvest as JSON
 
-### Geoportal Server 2.x
+### Geoportal Server 4.x
   * _Title:_
   * _URL:_ Example: http://gpt1.esri.com:8080/geoportal
   * _User name:_
@@ -121,7 +121,7 @@ STAC represent SpatioTemporal Asset Catalogs, see https://stacspec.org/ for deta
   * **Note:**
      * The folder need to have write permission for Java Application Server (e.g. Tomcat).
 
-### Geoportal Server 2.x
+### Geoportal Server 4.x
   * _Title:_
   * _URL:_ Example: http://gpt1:8080/geoportal
   * _User name:_
@@ -142,3 +142,10 @@ STAC represent SpatioTemporal Asset Catalogs, see https://stacspec.org/ for deta
   * **Note:** 
     * The Portal for ArcGIS site need to be registered with the Java keystore on the harvester server.
     * Only those metadata with valid url(s) inside will be harvested to Portal for ArcGIS.
+
+### Stac 
+  * _Title:_
+  * _URL:_ Example: http://localhost:8080/geoportal/stac 
+  * _User name:_
+  * _User password:_
+  * _Collection ID:_
