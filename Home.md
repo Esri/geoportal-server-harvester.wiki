@@ -14,7 +14,7 @@ Geoportal Server Harvester helps you harvest metadata from many sources into a l
 
 ## Installation
   * Install Geoportal Server Harvester - 3.x [Installation guide 3.x](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide)
-  * Install Geoportal Server Harvester - 4.x (coming soon)- [Installation guide 4.x](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide-4.x)
+  * Install Geoportal Server Harvester - 4.x [Installation guide 4.x](https://github.com/Esri/geoportal-server-harvester/wiki/Installation-guide-4.x)
 
 ## Using Geoportal Server Harvester
 Learn how to:
