@@ -13,9 +13,9 @@
   * For Harvester 2.7.0 onward, if you install this version on a machine where an earlier version was hosted, you will need to rename the h2 database or   put it in a different location. The 2.6.5 h2 database cannot be used with 2.7.0 onward.
   
 ### Installation steps without security
-  * Deploy harvester.war to Tomcat (e.g. drop harvester.war into Tomcat webapps folder)
+  * Deploy harvester.war to Tomcat (e.g. drop geoportal-harvester-war.war into Tomcat webapps folder)
   * Restart Tomcat if necessary
-  * Open Harvester application (e.g. http://localhost:8080/harvester)
+  * Open Harvester application (e.g. http://localhost:8080/geoportal-harvester-war)
   * Run quick smoke test by following steps in [Quick start guide](https://github.com/Esri/geoportal-server-harvester/wiki/Quick-start-guide)
 
 ### Custom configuration - security
@@ -44,8 +44,8 @@ Replace <server_host> with Harvester hostname.
     OR
   security.issuer=${HRV_ISSUER:https://<server_host>}  # For Prod deployment
 
-   #Replace harvester with App context and localhost:8080 with server_hostname
-  security.ui.redirectUri=${HRV_UI_REDIRECTURI:http://localhost:8080/harvester/callback-popup.html}  
+   #Replace **geoportal-harvester-war** with App context and localhost:8080 with server_hostname
+  security.ui.redirectUri=${HRV_UI_REDIRECTURI:http://localhost:8080/geoportal-harvester-war/callback-popup.html}  
 ```
 
 ## Configure client credentials for Harvester API access.
